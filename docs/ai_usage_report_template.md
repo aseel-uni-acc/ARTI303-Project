@@ -62,6 +62,6 @@ they go. Replace every [bracketed] field.
 
 We confirm that this report is complete and that all AI assistance used in the project is listed above.
 
-[Member A Jana Ali Al Ramadhan], [Member B Raseel Abdullah Aljabr], [Member C Name], [Member D Name], [Member E Aseel Ehab Rasim Alashqar] — December 1, 2026
+[Member A Jana Ali Al Ramadhan], [Member B Raseel Abdullah Aljabr], [Member C Fatimah Aldarwish], [Member D Name], [Member E Aseel Ehab Rasim Alashqar] — December 1, 2026
 ```[cite: 1]
 
