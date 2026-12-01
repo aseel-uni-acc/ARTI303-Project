@@ -113,8 +113,8 @@ deadline-radar/
 Python 3.11 or newer is required (tested with Python 3.14 on Windows 11).
 
 ```bash
-git clone <your-repository-url> deadline-radar
-cd deadline-radar
+git clone <https://github.com/aseel-uni-acc/ARTI303-Project.git> ARTI303-Project
+cd ARTI303-Project
 python -m venv .venv
 # Windows
 .venv\Scripts\activate
