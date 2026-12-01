@@ -1,0 +1,333 @@
+{
+  "test_documents": [
+    "ocw_01",
+    "ocw_02",
+    "ocw_14",
+    "ocw_16",
+    "ocw_20",
+    "ocw_26",
+    "ocw_30",
+    "syn_cs210",
+    "syn_math241",
+    "syn_arti250",
+    "syn_phys102",
+    "syn_engl205"
+  ],
+  "real (MIT OpenCourseWare)": {
+    "documents": 7,
+    "records": {
+      "labelled_records": 107,
+      "predicted_records": 103,
+      "matched_records": 92,
+      "precision": 0.893,
+      "recall": 0.86,
+      "f1": 0.876,
+      "type_accuracy": 0.783,
+      "date_accuracy": null,
+      "date_cases": 0,
+      "week_accuracy": 0.805,
+      "week_cases": 41,
+      "weight_accuracy": 1.0,
+      "weight_cases": 29,
+      "unsupported_dates": 1,
+      "unsupported_weights": 0
+    },
+    "lines": {
+      "test_lines": 550,
+      "positive_lines": 104,
+      "detector_model": {
+        "precision": 0.887,
+        "recall": 0.904,
+        "f1": 0.895
+      },
+      "detector_baseline": {
+        "precision": 0.883,
+        "recall": 0.654,
+        "f1": 0.751
+      },
+      "type_examples": 121,
+      "type_accuracy_model": 0.785,
+      "type_accuracy_baseline": 0.694,
+      "type_classes": [
+        "Assignment",
+        "Coursework",
+        "Final Exam",
+        "Lab Assessment",
+        "Midterm Exam",
+        "Other",
+        "Presentation",
+        "Project",
+        "Quiz"
+      ],
+      "type_confusion_matrix": [
+        [
+          58,
+          15,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          9
+        ]
+      ]
+    }
+  },
+  "synthetic (hand-written demo)": {
+    "documents": 5,
+    "records": {
+      "labelled_records": 49,
+      "predicted_records": 49,
+      "matched_records": 49,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "type_accuracy": 0.959,
+      "date_accuracy": 1.0,
+      "date_cases": 29,
+      "week_accuracy": 1.0,
+      "week_cases": 42,
+      "weight_accuracy": 1.0,
+      "weight_cases": 40,
+      "unsupported_dates": 0,
+      "unsupported_weights": 0
+    },
+    "lines": {
+      "test_lines": 117,
+      "positive_lines": 48,
+      "detector_model": {
+        "precision": 0.98,
+        "recall": 1.0,
+        "f1": 0.99
+      },
+      "detector_baseline": {
+        "precision": 0.953,
+        "recall": 0.854,
+        "f1": 0.901
+      },
+      "type_examples": 52,
+      "type_accuracy_model": 0.962,
+      "type_accuracy_baseline": 0.923,
+      "type_classes": [
+        "Assignment",
+        "Coursework",
+        "Final Exam",
+        "Lab Assessment",
+        "Midterm Exam",
+        "Practical Exam",
+        "Presentation",
+        "Project",
+        "Quiz"
+      ],
+      "type_confusion_matrix": [
+        [
+          16,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11
+        ]
+      ]
+    }
+  },
+  "all_test_documents": {
+    "records": {
+      "labelled_records": 156,
+      "predicted_records": 152,
+      "matched_records": 141,
+      "precision": 0.928,
+      "recall": 0.904,
+      "f1": 0.916,
+      "type_accuracy": 0.844,
+      "date_accuracy": 1.0,
+      "date_cases": 29,
+      "week_accuracy": 0.904,
+      "week_cases": 83,
+      "weight_accuracy": 1.0,
+      "weight_cases": 69,
+      "unsupported_dates": 1,
+      "unsupported_weights": 0
+    }
+  }
+}

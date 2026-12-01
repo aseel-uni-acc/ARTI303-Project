@@ -1,0 +1,53 @@
+# Deadline Radar configuration.
+# Every number that changes the behaviour of the application lives here,
+# so nothing important is hidden inside the code ("no magic numbers").
+# Copy this file to config/config.local.yaml to keep personal changes out of Git;
+# the app reads config.local.yaml first when it exists.
+
+app:
+  name: "Deadline Radar"
+  tagline: "Every course outline in one calendar"
+
+upload:
+  allowed_extensions: ["pdf", "docx"]
+  max_file_size_mb: 10          # larger files are rejected with a clear message
+  max_files: 12                 # documents processed together in one session
+  min_text_characters: 150      # less text than this = empty or unreadable document
+  scanned_chars_per_page: 40    # fewer characters per page = probably a scanned image
+
+ocr:
+  enabled: true                 # try Tesseract OCR when a PDF has no text layer
+  language: "eng"
+  dpi: 200                      # resolution used to turn a PDF page into an image
+
+semester:
+  name: "Fall 2026"
+  start_date: "2026-08-23"      # first day (Sunday) of teaching week 1
+  total_weeks: 18               # teaching weeks + final examination period
+  date_order: "DMY"             # how to read 05/10/2026: DMY = 5 October, MDY = May 10
+
+extraction:
+  model_path: "artifacts/assessment_classifier.joblib"
+  detection_threshold: 0.5      # minimum probability for "this line describes an assessment"
+  review_confidence_threshold: 0.7   # records below this confidence are flagged for review
+  duplicate_name_similarity: 0.88    # 0-1 similarity for two names to count as the same assessment
+  random_seed: 42
+
+workload:
+  # Weekly workload score = number of assessments
+  #                       + exam_extra_points for every midterm / final / practical exam
+  #                       + same_day_extra_points for every extra assessment on an already busy day
+  exam_extra_points: 1.0
+  same_day_extra_points: 0.5
+  # Score thresholds for the workload levels (Low is everything below "moderate").
+  levels:
+    moderate: 2
+    high: 4
+    critical: 6
+
+dashboard:
+  upcoming_days: 14             # "upcoming" means due within this many days
+
+logging:
+  level: "INFO"
+  file: "logs/deadline_radar.log"

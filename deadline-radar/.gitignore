@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# Local settings and secrets
+.env
+config/config.local.yaml
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp.pdf
+
+# Student uploads are never stored, but keep any private outlines out of Git
+private_outlines/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

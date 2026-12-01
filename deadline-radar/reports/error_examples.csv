@@ -1,0 +1,168 @@
+doc_id,outcome,label_item,predicted_item,label_type,predicted_type,label_date,predicted_date,label_week,predicted_week,label_weight,predicted_weight,flags,evidence,label_notes
+ocw_01,matched,Problem sets,Problem sets,Assignment,Assignment,,,,,30,30.0,no_date_or_week,Problem sets | 30%,grading table category
+ocw_01,missed (false negative),Finger exercises,,Assignment,,,,,,10,,,Completion of mandatory finger exercises | 10%,
+ocw_01,matched,Midterm Quiz,Midterm Quiz,Midterm Exam,Midterm Exam,,,,,20,20.0,no_date_or_week,Midterm Quiz | 20%,
+ocw_01,matched,Final Quiz,Final Quiz,Final Exam,Final Exam,,,,,40,40.0,no_date_or_week,Final Quiz | 40%,also listed in session 12
+ocw_01,matched,Pset 0,Pset 0,Assignment,Assignment,,,,,,,"low_confidence, no_date_or_week","3 | String Manipulation, Guess and Check, Approximations, Bisection | Pset 0 due",session 3 (session numbers are not weeks)
+ocw_01,matched,Pset 1,Pset 1,Assignment,Assignment,,,,,,,no_date_or_week,"5 | Tuples, Lists, Aliasing, Mutability, Cloning | Pset 1 due",session 5
+ocw_01,matched,Pset 2,Pset 2,Assignment,Assignment,,,,,,,no_date_or_week,"7 | Testing, Debugging, Exceptions, Assertions | Pset 2 due; Quiz 1",session 7
+ocw_01,matched,Quiz 1,Quiz 1,Quiz,Quiz,,,,,,,no_date_or_week,"7 | Testing, Debugging, Exceptions, Assertions | Pset 2 due; Quiz 1",session 7
+ocw_01,matched,Pset 3,Pset 3,Assignment,Assignment,,,,,,,"low_confidence, no_date_or_week",9 | Python Classes and Inheritance | Pset 3 due; Pset 4 released,session 9
+ocw_01,matched,Pset 4,Pset 4,Assignment,Assignment,,,,,,,"low_confidence, no_date_or_week","10 | Understanding Program Efficiency, Part 1 | Pset 4 due; Pset 5 released",session 10
+ocw_01,missed (false negative),Pset 5,,Assignment,,,,,,,,,Pset 5 due; Final Quiz,session 12
+ocw_01,extra (false positive),,Exercises,,Assignment,,,,,,10.0,"low_confidence, no_date_or_week",Completion of mandatory finger exercises | 10%,
+ocw_01,extra (false positive),,Searching and Sorting Pset 5,,Quiz,,,,,,,"low_confidence, no_date_or_week",12 Searching and Sorting Pset 5 due; Final Quiz,
+ocw_02,matched,Attendance,Attendance,Coursework,Coursework,,,,,10,10.0,no_date_or_week,Attendance | 10%,
+ocw_02,matched,Discussion posts,Discussion posts,Assignment,Coursework,,,,,20,20.0,"low_confidence, no_date_or_week",Discussion posts (10) | 20%,grading category
+ocw_02,matched,Geography quiz,Geography quiz,Quiz,Quiz,,,3,,5,5.0,no_date_or_week,Geography quiz | 5%,listed under the Week 3 heading
+ocw_02,matched,Classical texts quiz,Classical texts quiz,Quiz,Quiz,,,6,,5,5.0,no_date_or_week,Classical texts quiz | 5%,listed under the Week 6 heading
+ocw_02,matched,Mid-semester check-in,Mid-semester check-in,Other,Other,,,,,5,5.0,no_date_or_week,Mid-semester check-in | 5%,
+ocw_02,matched,Midterm,Midterm,Midterm Exam,Midterm Exam,,,9,,15,15.0,no_date_or_week,Midterm | 15%,listed under the Week 9 heading
+ocw_02,matched,Timeline proposal,Timeline proposal,Project,Assignment,,,12,,5,5.0,"low_confidence, no_date_or_week",Timeline proposal (5%) and final project (15%) | 20%,proposal due in Week 12
+ocw_02,matched,Final project,Final project,Project,Project,,,15,,15,15.0,no_date_or_week,Timeline proposal (5%) and final project (15%) | 20%,final timelines due in Week 15
+ocw_02,matched,Final exam,Final exam,Final Exam,Final Exam,,,15,15,20,20.0,,Final exam | 20% || Final exam,listed under the Week 15 heading
+ocw_02,matched,Week 2 discussion post,Week 2 discussion post,Assignment,Coursework,,,2,2,,,low_confidence,Assignment due: Week 2 discussion post,
+ocw_02,matched,Week 3 discussion post,Week 3 discussion post,Assignment,Coursework,,,3,3,,,low_confidence,Assignment due: Week 3 discussion post,
+ocw_02,matched,Week 4 discussion post,Week 4 discussion post,Assignment,Coursework,,,4,4,,,low_confidence,Assignment due: Week 4 discussion post,
+ocw_02,matched,Week 5 discussion post,Week 5 discussion post,Assignment,Coursework,,,5,5,,,low_confidence,Assignment due: Week 5 discussion post,
+ocw_02,matched,Week 6 discussion post,Week 6 discussion post,Assignment,Coursework,,,6,6,,,low_confidence,Assignment due: Week 6 discussion post,
+ocw_02,matched,Week 7 discussion post,Week 7 discussion post,Assignment,Coursework,,,7,7,,,low_confidence,Assignment due: Week 7 discussion post,
+ocw_02,matched,Week 8 discussion post,Week 8 discussion post,Assignment,Coursework,,,8,8,,,low_confidence,Assignment due: Week 8 discussion post,
+ocw_02,matched,Week 10 discussion post,Week 10 discussion post,Assignment,Coursework,,,10,10,,,low_confidence,Assignment due: Week 10 discussion post,
+ocw_02,matched,Week 11 discussion post,Week 11 discussion post,Assignment,Coursework,,,11,11,,,low_confidence,Assignment due: Week 11 discussion post,
+ocw_02,matched,Week 12 discussion post,Week 12 discussion post,Assignment,Coursework,,,12,12,,,low_confidence,Assignment due: Week 12 discussion post,
+ocw_02,matched,Week 13 discussion post,Week 13 discussion post,Assignment,Coursework,,,13,13,,,low_confidence,Assignment due: Week 13 discussion post,
+ocw_02,matched,Week 14 discussion post,Week 14 discussion post,Assignment,Coursework,,,14,14,,,low_confidence,Assignment due: Week 14 discussion post,
+ocw_02,extra (false positive),,Assignment,,Assignment,,,,12,,,low_confidence,Assignment due: Timeline proposals,
+ocw_02,extra (false positive),,Assignment,,Final Exam,,,,15,,,low_confidence,Assignment due: Final timelines,
+ocw_14,matched,Problem sets,Problem sets,Assignment,Midterm Exam,,,,,25,25.0,no_date_or_week,"There are nine problem sets, two one-hour in-class exams, and a three-hour final exam. || Problem sets | 25%",
+ocw_14,matched,Hour exams,Hour exams,Midterm Exam,Midterm Exam,,,,,40,40.0,no_date_or_week,Hour exams | 40%,two one-hour exams
+ocw_14,matched,Final exam,Final exam,Final Exam,Final Exam,,,,,35,35.0,no_date_or_week,Final exam | 35% || 40 | Final Exam | Final Exam,
+ocw_14,matched,Exam 1,Exam 1,Midterm Exam,Midterm Exam,,,,,,,no_date_or_week,15 | Exam 1 on Topics 1-4 | Exam 1,
+ocw_14,matched,Exam 2,Exam 2,Midterm Exam,Midterm Exam,,2026-09-05,,2,,,"ambiguous_day_month, year_inferred",29 | Exam 2 on Topics 5-9 | Exam 2,
+ocw_14,matched,Problem Set 1,Problem Set 1,Assignment,Assignment,,,,,,,no_date_or_week,3 | Topic 2: Analytic Functions | Problem Set 1 due,
+ocw_14,matched,Problem Set 2,Problem Set 2,Assignment,Assignment,,,,,,,no_date_or_week,6 | Topic 2: Analytic Functions (cont.) | Problem Set 2 due,
+ocw_14,matched,Problem Set 3,Problem Set 3,Assignment,Assignment,,,,,,,no_date_or_week,9 | Topic 3: Cauchy's Theorem (cont.) | Problem Set 3 due,
+ocw_14,matched,Problem Set 4,Problem Set 4,Assignment,Assignment,,,,,,,no_date_or_week,12 | Topic 4: Cauchy Integral Formula (cont.) | Problem Set 4 due,
+ocw_14,matched,Problem Set 5,Problem Set 5,Assignment,Assignment,,,,,,,no_date_or_week,18 | Topic 7: Taylor and Laurent Series | Problem Set 5 due,
+ocw_14,matched,Problem Set 6,Problem Set 6,Assignment,Assignment,,,,,,,no_date_or_week,Problem Set 6 due,
+ocw_14,matched,Problem Set 7,Problem Set 7,Assignment,Assignment,,,,,,,no_date_or_week,27 | Topic 10: Conformal Transformations | Problem Set 7 due,
+ocw_14,matched,Problem Set 8,Problem Set 8,Assignment,Assignment,,,,,,,no_date_or_week,32 | Topic 11: Argument Principle | Problem Set 8 due,
+ocw_14,matched,Problem Set 9,Problem Set 9,Assignment,Assignment,,,,,,,no_date_or_week,36 | Topic 12: Laplace Transform | Problem Set 9 due,
+ocw_16,missed (false negative),Class participation and response papers,,Coursework,,,,,,45,,,Class participation and response papers | 45%,
+ocw_16,matched,Student-led discussions,Student-led discussions,Presentation,Assignment,,,,,10,10.0,"low_confidence, no_date_or_week",Student-led discussions | 10%,
+ocw_16,matched,Final paper,Final paper,Assignment,Final Exam,,,14,,30,30.0,no_date_or_week,Final paper | 30%,
+ocw_16,matched,Oral presentations,Oral presentations,Presentation,Presentation,,,12,,15,15.0,no_date_or_week,Oral presentations | 15%,weeks 12 and 13
+ocw_16,matched,University and Slavery essay,University and Slavery essay,Assignment,Assignment,,,2,2,,,low_confidence,Assignment due: University and Slavery essay (see Assignments section),
+ocw_16,missed (false negative),Paper topics and bibliography,,Assignment,,,,5,,,,,"Paper topics, bibliography, and preliminary research for the final paper due.",
+ocw_16,matched,Response paper,Response paper,Assignment,Assignment,,,1,1,,,,Assignment due: Response paper || Response paper,week 1
+ocw_16,matched,Response paper,Response paper,Assignment,Assignment,,,3,3,,,,Assignment due: Response paper,week 3
+ocw_16,matched,Response paper,Response paper,Assignment,Assignment,,,4,4,,,,Assignment due: Response paper,week 4
+ocw_16,missed (false negative),Response paper,,Assignment,,,,5,,,,,Response paper,week 5 (listed under Assignments due)
+ocw_16,matched,Response paper,Response paper,Assignment,Assignment,,,6,6,,,,Assignment due: Response paper,week 6
+ocw_16,matched,Response paper,Response paper,Assignment,Assignment,,,7,7,,,,Assignment due: Response paper,week 7
+ocw_16,matched,Response paper,Response paper,Assignment,Assignment,,,8,8,,,,Assignment due: Response paper,week 8
+ocw_16,matched,Response paper,Response paper,Assignment,Assignment,,,9,9,,,,Assignment due: Response paper,week 9
+ocw_16,matched,Response paper,Response paper,Assignment,Assignment,,,10,10,,,,Assignment due: Response paper,week 10
+ocw_16,extra (false positive),,Participation,,Coursework,,,,,,45.0,no_date_or_week,Class participation and response papers | 45%,
+ocw_16,extra (false positive),,Assignments,,Assignment,,,,,,,"low_confidence, no_date_or_week",Assignments due:,
+ocw_16,extra (false positive),,Paper topics,,Assignment,,,,,,,"low_confidence, no_date_or_week","Paper topics, bibliography, and preliminary research for the final paper due.",
+ocw_20,matched,Weekly analysis,Weekly analysis,Assignment,Coursework,,,,,70;7,70.0,"low_confidence, no_date_or_week",Weekly analysis (10 projects) | 70% (7% each),
+ocw_20,missed (false negative),Reflection on weekly analysis,,Assignment,,,,,,10;5,,,Reflection on weekly analysis (2 papers) | 10% (5% each),
+ocw_20,matched,Final project,Final project,Project,Project,,,14,,13,13.0,no_date_or_week,Final project (essay + discussion) | 13%,due in the row of week XIV
+ocw_20,matched,Participation,Participation,Coursework,Coursework,,,,,7,7.0,no_date_or_week,Participation | 7%,
+ocw_20,missed (false negative),Week 1 analysis,,Assignment,,,,1,,,,,Week 1 analysis due,
+ocw_20,missed (false negative),Week 2 analysis,,Assignment,,,,2,,,,,Week 2 analysis due,
+ocw_20,matched,Week 3 analysis,Week 3 analysis,Assignment,Assignment,,,3,3,,,low_confidence,III | 1964: A Hard Day's Night | Week 3 analysis due,
+ocw_20,matched,Week 4 analysis,Week 4 analysis,Assignment,Assignment,,,4,4,,,low_confidence,IV | 1964: Beatles for Sale | Week 4 analysis due,
+ocw_20,missed (false negative),Week 5 analysis,,Assignment,,,,5,,,,,Week 5 analysis due,
+ocw_20,matched,Week 6 analysis,Week 6 analysis,Assignment,Assignment,,,6,6,,,low_confidence,VI | 1965: Help! | Week 6 analysis due,
+ocw_20,matched,Week 7 analysis,Week 7 analysis,Assignment,Assignment,,,7,7,,,low_confidence,VII | 1965: Rubber Soul | Week 7 analysis due,
+ocw_20,matched,Week 8 analysis,Week 8 analysis,Assignment,Assignment,,,8,8,,,low_confidence,VIII | 1966: Revolver | Week 8 analysis due,
+ocw_20,matched,Week 9 analysis,Week 9 analysis,Assignment,Assignment,,,9,9,,,low_confidence,IX | Magical Mystery Tour 1967: Sergeant Pepper's Lonely Hearts Club Band | Week 9 analysis due,
+ocw_20,missed (false negative),Week 10 analysis,,Assignment,,,,10,,,,,Week 10 analysis due,
+ocw_20,matched,Week 11 analysis,Week 11 analysis,Assignment,Assignment,,,11,11,,,low_confidence,XI | 1968: The Beatles 1969: Yellow Submarine | Week 11 analysis due,
+ocw_20,matched,Week 12 analysis,Week 12 analysis,Assignment,Assignment,,,12,12,,,low_confidence,XII | 1969: Yellow Submarine 1969: Abbey Road | Week 12 analysis due,
+ocw_20,matched,Week 13 analysis,Week 13 analysis,Assignment,Assignment,,,13,13,,,low_confidence,XIII | 1969: Abbey Road 1970: Let It Be | Week 13 analysis due,
+ocw_20,matched,Week 14 analysis,Week 14 analysis,Assignment,Project,,,14,14,,,,XIV | 1970: Let It Be Paper Discussion | Week 14 analysis due Final project due,
+ocw_20,matched,Week 15 analysis,Week 15 analysis,Assignment,Assignment,,,15,15,,,low_confidence,XV | Wrap-up | Week 15 analysis due,
+ocw_20,extra (false positive),,Reflection,,Assignment,,,,,,10.0,"low_confidence, no_date_or_week",Reflection on weekly analysis (2 papers) | 10% (5% each),
+ocw_26,matched,Homework + lab reports,Homework + lab reports,Assignment,Lab Assessment,,,,,10,10.0,no_date_or_week,Homework + lab reports | 10%,
+ocw_26,matched,Quiz,Quiz,Quiz,Quiz,,,,,30,30.0,no_date_or_week,Quiz | 30%,
+ocw_26,matched,Final exam,Final exam,Final Exam,Final Exam,,,,,60,60.0,no_date_or_week,Final exam | 60% || Exam | Final exam,
+ocw_26,matched,Homework 1,Homework 1,Assignment,Assignment,,,,,,,no_date_or_week,Lec 4 | Combustion and thermochemistry | Homework 1 due Lab report 1 due,
+ocw_26,matched,Homework 2,Homework 2,Assignment,Assignment,,,,,,,no_date_or_week,Lec 6 | Gas properties and fuel - air cycle; cycle simulation | Homework 2 due,
+ocw_26,matched,Homework 3,Homework 3,Assignment,Assignment,,,,,,,no_date_or_week,Lec 8 | Intake and exhaust processes | Homework 3 due,
+ocw_26,matched,Homework 4,Homework 4,Assignment,Assignment,,,,,,,no_date_or_week,Quiz | Covering Lectures 1 - 6 | Homework 4 due,
+ocw_26,matched,Homework 5,Homework 5,Assignment,Assignment,,,,,,,no_date_or_week,Lec 11 | SI engine emissions | Homework 5 due,
+ocw_26,matched,Homework 6,Homework 6,Assignment,Assignment,,,,,,,no_date_or_week,Lec 12 | SI engine emissions (cont.) | Homework 6 due,
+ocw_26,matched,Homework 7,Homework 7,Assignment,Assignment,,,,,,,no_date_or_week,Lec 15 | Diesel engine characteristics | Homework 7 due,
+ocw_26,matched,Homework 8,Homework 8,Assignment,Assignment,,,,,,,no_date_or_week,Lec 19 | Engine friction and tribology | Homework 8 due,
+ocw_26,matched,Homework 9,Homework 9,Assignment,Assignment,,,,,,,no_date_or_week,"Lec 21 | Hydrogen, fuel cell and battery | Homework 9 due",
+ocw_26,matched,Lab report 1,Lab report 1,Lab Assessment,Lab Assessment,,,,,,,no_date_or_week,Lec 4 | Combustion and thermochemistry | Homework 1 due Lab report 1 due,
+ocw_26,matched,Lab report 2,Lab report 2,Lab Assessment,Lab Assessment,,,,,,,no_date_or_week,"Lec 16 | Diesel engine: injection, ignition and combustion | Lab report 2 due",
+ocw_30,matched,Problem sets,Problem sets,Assignment,Assignment,,,,,40,40.0,no_date_or_week,6 problem sets: 40% || Upload all your problem set solutions to the class website before class on the due date.,
+ocw_30,matched,Short quizzes,Short quizzes,Quiz,Quiz,,,,,20,20.0,"low_confidence, no_date_or_week",2 short quizzes (about 15 mins each): total of 20% (all open book),
+ocw_30,matched,Mid-term exam,Mid-term exam,Midterm Exam,Midterm Exam,,,,,15,15.0,no_date_or_week,Mid-term exam: 15% (open book; data provided in advance),
+ocw_30,matched,Final exam,Final exam,Final Exam,Final Exam,,,,,20,20.0,no_date_or_week,Final exam: 20% (open book; data provided in advance),
+ocw_30,matched,Attendance and participation,Attendance and participation,Coursework,Coursework,,,,,5,5.0,no_date_or_week,Attendance and participation: 5%,
+ocw_30,matched,Problem set 1,Problem set 1,Assignment,Assignment,,,,,,,no_date_or_week,Session 3: Features and Processes; problem set 1 due,
+ocw_30,matched,Problem set 2,Problem set 2,Assignment,Assignment,,,,,,,no_date_or_week,Session 6: Length and Tone; problem set 2 due,
+ocw_30,matched,Problem set 3,Problem set 3,Assignment,Assignment,,,,,,,no_date_or_week,Session 11: Optimality Theory Basics; problem set 3 due,
+ocw_30,missed (false negative),Problem set 4,,Assignment,,,,,,,,,problem set 4 due,
+ocw_30,missed (false negative),Problem set 5,,Assignment,,,,,,,,,problem set 5 due,
+ocw_30,missed (false negative),Problem set 6,,Assignment,,,,,,,,,problem set 6 due,
+ocw_30,missed (false negative),Quiz 1,,Quiz,,,,,,,,,Session 8: Vowel Harmony (continued); quiz 1,
+ocw_30,missed (false negative),Quiz 2,,Quiz,,,,,,,,,Session 23: Morphology: Reduplication; quiz 2,
+ocw_30,extra (false positive),,OT,,Assignment,,,,,,,no_date_or_week,Session 15: OT: Blockage; problem set 4 due,
+ocw_30,extra (false positive),,Factorial Typologies,,Assignment,,,,,,,no_date_or_week,Session 18: Factorial Typologies: Stress; problem set 5 due,
+ocw_30,extra (false positive),,Morphology,,Assignment,,,,,,,no_date_or_week,Session 21: Morphology: Infixing; problem set 6 due,
+syn_cs210,matched,Quiz 1,Quiz 1,Quiz,Quiz,2026-09-16,2026-09-16,4,4,5,5.0,,"Quiz 1 | 5% | September 16, 2026",
+syn_cs210,matched,Assignment 1,Assignment 1,Assignment,Assignment,2026-09-20,2026-09-20,5,5,10,10.0,,"Assignment 1 | 10% | Sep 20, 2026 || Assignment 1 will be released on September 6, 2026 and is due on September 20, 2026 at 11:59 pm.",release date must be ignored
+syn_cs210,matched,Quiz 2,Quiz 2,Quiz,Quiz,2026-10-07,2026-10-07,7,7,5,5.0,,"Quiz 2 | 5% | Oct 7, 2026",
+syn_cs210,matched,Midterm Exam,Midterm Exam,Midterm Exam,Midterm Exam,2026-10-14,2026-10-14,8,8,25,25.0,,"Midterm Exam | 25% | Wednesday, October 14, 2026",
+syn_cs210,matched,Assignment 2,Assignment 2,Assignment,Assignment,2026-11-01,2026-11-01,11,11,10,10.0,,"Assignment 2 | 10% | Nov 1, 2026",
+syn_cs210,matched,Lab Test,Lab Test,Lab Assessment,Lab Assessment,2026-11-11,2026-11-11,12,12,10,10.0,,"Lab Test | 10% | Nov 11, 2026",
+syn_cs210,matched,Assignment 3,Assignment 3,Assignment,Assignment,2026-11-24,2026-11-24,14,14,10,10.0,,"Assignment 3 | 10% | Nov 24, 2026",
+syn_cs210,matched,Final Exam,Final Exam,Final Exam,Final Exam,,,,,25,25.0,"date_tba, no_date_or_week",Final Exam | 25% | To be announced by the registrar,date is TBA
+syn_math241,matched,Weekly quizzes,Weekly quizzes,Quiz,Quiz,,,,,20,20.0,"low_confidence, no_date_or_week",Weekly quizzes (4 quizzes): 20%,category
+syn_math241,matched,Homework,Homework,Assignment,Assignment,,,,,15,15.0,no_date_or_week,Homework: 15%,category
+syn_math241,matched,Midterm examination,Midterm examination,Midterm Exam,Midterm Exam,,,8,8,25,25.0,,Midterm examination: 25% || 8 | Review | Midterm Examination,
+syn_math241,matched,Final examination,Final examination,Final Exam,Final Exam,,,,,40,40.0,no_date_or_week,Final examination: 40% || 16-17 | Final examination period | Final Examination (date set by the registrar),weeks 16-17 = exam period range
+syn_math241,matched,Quiz 1,Quiz 1,Quiz,Quiz,,,3,3,,,,3 | Matrix operations | Quiz 1,
+syn_math241,matched,Homework 1,Homework 1,Assignment,Assignment,,,4,4,,,,4 | Matrix inverses | Homework 1 due,
+syn_math241,matched,Quiz 2,Quiz 2,Quiz,Quiz,,,5,5,,,,5 | Determinants | Quiz 2,
+syn_math241,matched,Homework 2,Homework 2,Assignment,Assignment,,,6,6,,,,6 | Vector spaces | Homework 2 due,
+syn_math241,matched,Quiz 3,Quiz 3,Quiz,Quiz,,,10,10,,,,10 | Bases and dimension | Quiz 3; Homework 3 due,
+syn_math241,matched,Homework 3,Homework 3,Assignment,Assignment,,,10,10,,,,10 | Bases and dimension | Quiz 3; Homework 3 due,
+syn_math241,matched,Homework 4,Homework 4,Assignment,Assignment,,,12,12,,,,12 | Diagonalisation | Homework 4 due,
+syn_math241,matched,Quiz 4,Quiz 4,Quiz,Quiz,,,14,14,,,,14 | Least squares | Quiz 4; Homework 5 due,
+syn_math241,matched,Homework 5,Homework 5,Assignment,Assignment,,,14,14,,,,14 | Least squares | Quiz 4; Homework 5 due,
+syn_arti250,matched,Quiz 1,Quiz 1,Quiz,Quiz,,,4,4,5,5.0,,Quiz 1 will be held in Week 4 and Quiz 2 in Week 9; each quiz is worth 5% of the final grade.,two assessments in one sentence
+syn_arti250,matched,Quiz 2,Quiz 2,Quiz,Quiz,,,9,9,5,5.0,,Quiz 1 will be held in Week 4 and Quiz 2 in Week 9; each quiz is worth 5% of the final grade.,
+syn_arti250,matched,Assignment 1,Assignment 1,Assignment,Assignment,2026-09-20,2026-09-20,5,5,5,5.0,low_confidence,Assignment 1 is released on 06/09/2026 and must be submitted by 20/09/2026. It is worth 5%.,weight is in the next sentence
+syn_arti250,matched,Assignment 2,Assignment 2,Assignment,Assignment,2026-10-05,2026-10-05,7,7,5,5.0,ambiguous_day_month,Assignment 2 is due on 05/10/2026 and is worth 5%.,05/10 is ambiguous (DMY = 5 October)
+syn_arti250,matched,Midterm exam,Midterm exam,Midterm Exam,Midterm Exam,2026-10-15,2026-10-15,8,8,20,20.0,,The midterm exam takes place on 15/10/2026 and counts for 20%.,
+syn_arti250,matched,Assignment 3,Assignment 3,Assignment,Assignment,2026-11-19,2026-11-19,13,13,15,15.0,,"Assignment 3 must be submitted on November 19, 2026, and accounts for 15%.",
+syn_arti250,matched,Project proposal,Project proposal,Project,Assignment,2026-10-25,2026-10-25,10,10,5,5.0,low_confidence,The course project has two parts: the project proposal (5%) is due on 25/10/2026 and the final project report (15%) is due on 26/11/2026.,
+syn_arti250,matched,Final project report,Final project report,Project,Project,2026-11-26,2026-11-26,14,14,15,15.0,,The course project has two parts: the project proposal (5%) is due on 25/10/2026 and the final project report (15%) is due on 26/11/2026.,
+syn_arti250,matched,Project presentations,Project presentations,Presentation,Presentation,,,15,15,10,10.0,low_confidence,Project presentations will take place during Week 15 (10%).,
+syn_arti250,matched,Final exam,Final exam,Final Exam,Final Exam,,,,,15,15.0,"date_tba, no_date_or_week",The final exam (15%) will be scheduled by the university; the date is TBA.,date is TBA
+syn_phys102,matched,Lab Report 1,Lab Report 1,Lab Assessment,Lab Assessment,2026-09-10,2026-09-10,3,3,3,3.0,,Lab Report 1 | 3 | 10 Sep 2026 | 3%,
+syn_phys102,matched,Lab Report 2,Lab Report 2,Lab Assessment,Lab Assessment,2026-09-24,2026-09-24,5,5,3,3.0,,Lab Report 2 | 5 | 24 Sep 2026 | 3%,
+syn_phys102,matched,Quiz 1,Quiz 1,Quiz,Quiz,2026-09-29,2026-09-29,6,6,5,5.0,,Quiz 1 | 6 | 29 Sep 2026 | 5%,
+syn_phys102,matched,Midterm Exam,Midterm Exam,Midterm Exam,Midterm Exam,2026-10-13,2026-10-13,8,8,20,20.0,,Midterm Exam | 8 | 13 Oct 2026 | 20%,
+syn_phys102,matched,Lab Report 3,Lab Report 3,Lab Assessment,Lab Assessment,2026-10-22,2026-10-22,9,9,3,3.0,,Lab Report 3 | 9 | 22 Oct 2026 | 3%,
+syn_phys102,matched,Quiz 2,Quiz 2,Quiz,Quiz,2026-11-03,2026-11-03,11,11,5,5.0,,Quiz 2 | 11 | 3 Nov 2026 | 5%,
+syn_phys102,matched,Lab Report 4,Lab Report 4,Lab Assessment,Lab Assessment,2026-11-12,2026-11-12,12,12,3,3.0,,Lab Report 4 | 12 | 12 Nov 2026 | 3%,
+syn_phys102,matched,Lab Report 5,Lab Report 5,Lab Assessment,Lab Assessment,2026-11-25,2026-11-25,14,14,3,3.0,,Lab Report 5 | 14 | 25 Nov 2026 | 3%,
+syn_phys102,matched,Practical Exam,Practical Exam,Practical Exam,Practical Exam,2026-12-13,2026-12-13,17,17,15,15.0,,Practical Exam | 17 | 13-17 Dec 2026 | 15%,date range
+syn_phys102,matched,Final Exam,Final Exam,Final Exam,Final Exam,,,,,40,40.0,"date_tba, no_date_or_week",Final Exam | 17-18 | TBA | 40%,date is TBA; weeks 17-18
+syn_engl205,matched,Memo assignment,Memo assignment,Assignment,Assignment,2026-09-18,2026-09-18,4,4,10,10.0,year_inferred,Memo assignment (10%): due Sep 18.,"no year, written '10 percent' and 'Sept. 18th' in the PDF"
+syn_engl205,matched,Instructions manual,Instructions manual,Assignment,Assignment,2026-10-21,2026-10-21,9,9,15,15.0,"low_confidence, multiple_dates, year_inferred",Instructions manual: draft due on the 7 October; final version due Oct 21 (15%).,two dates; final version is the deadline
+syn_engl205,matched,Oral presentation 1,Oral presentation 1,Presentation,Presentation,2026-10-26,2026-10-26,10,10,5,5.0,year_inferred,Oral presentation 1 (5%): week of October 26.,
+syn_engl205,matched,Group project proposal,Group project proposal,Project,Project,2026-11-04,2026-11-04,11,11,10,10.0,,"Group project proposal (10%) due November 4, 2026.",
+syn_engl205,matched,Peer review workshop participation,Peer review workshop participation,Coursework,Coursework,2026-11-10,2026-11-10,12,12,5,5.0,year_inferred,"Peer review workshop participation (5%): Tuesday, November 10.",
+syn_engl205,matched,Final group presentation,Final group presentation,Presentation,Presentation,2026-12-02,2026-12-02,15,15,15,15.0,,"Final group presentation (15%) on December 2, 2026.",
+syn_engl205,matched,Final portfolio,Final portfolio,Assignment,Assignment,2026-11-26,2026-11-26,14,14,25,25.0,low_confidence,"The final portfolio (25%) is due on November 26, 2026.",date split across two lines in the PDF
+syn_engl205,matched,Weekly reading responses,Weekly reading responses,Assignment,Coursework,,,,,15,15.0,"low_confidence, no_date_or_week",Weekly reading responses (15%) are submitted every Sunday.,

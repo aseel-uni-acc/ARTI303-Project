@@ -1,0 +1,91 @@
+doc_id,file_path,course,source_type,split
+ocw_01,data/raw/ocw_pdf/ocw_01.pdf,Introduction to Computer Science and Programming in Python,real (MIT OpenCourseWare),test
+ocw_02,data/raw/ocw_pdf/ocw_02.pdf,Dynastic China,real (MIT OpenCourseWare),test
+ocw_03,data/raw/ocw_pdf/ocw_03.pdf,"Signals, Systems and Inference",real (MIT OpenCourseWare),unlabelled
+ocw_04,data/raw/ocw_pdf/ocw_04.pdf,Computer System Engineering,real (MIT OpenCourseWare),unlabelled
+ocw_05,data/raw/ocw_pdf/ocw_05.pdf,Unified Engineering: Materials and Structures,real (MIT OpenCourseWare),unlabelled
+ocw_06,data/raw/ocw_pdf/ocw_06.pdf,Optics,real (MIT OpenCourseWare),train
+ocw_07,data/raw/ocw_pdf/ocw_07.pdf,Cognitive Robotics,real (MIT OpenCourseWare),unlabelled
+ocw_08,data/raw/ocw_pdf/ocw_08.pdf,Intermediate Microeconomic Theory,real (MIT OpenCourseWare),train
+ocw_09,data/raw/ocw_pdf/ocw_09.pdf,Design and Analysis of Algorithms,real (MIT OpenCourseWare),train
+ocw_10,data/raw/ocw_pdf/ocw_10.pdf,Real Analysis,real (MIT OpenCourseWare),train
+ocw_11,data/raw/ocw_pdf/ocw_11.pdf,The Human Brain,real (MIT OpenCourseWare),unlabelled
+ocw_12,data/raw/ocw_pdf/ocw_12.pdf,Combinatorial Analysis,real (MIT OpenCourseWare),train
+ocw_13,data/raw/ocw_pdf/ocw_13.pdf,Principles of Discrete Applied Mathematics,real (MIT OpenCourseWare),train
+ocw_14,data/raw/ocw_pdf/ocw_14.pdf,Complex Variables with Applications,real (MIT OpenCourseWare),test
+ocw_15,data/raw/ocw_pdf/ocw_15.pdf,Interactive Music Systems,real (MIT OpenCourseWare),unlabelled
+ocw_16,data/raw/ocw_pdf/ocw_16.pdf,Theories and Methods in the Study of History,real (MIT OpenCourseWare),test
+ocw_17,data/raw/ocw_pdf/ocw_17.pdf,System Safety,real (MIT OpenCourseWare),train
+ocw_18,data/raw/ocw_pdf/ocw_18.pdf,Writing About Literature: Writing About Love,real (MIT OpenCourseWare),unlabelled
+ocw_19,data/raw/ocw_pdf/ocw_19.pdf,Networks,real (MIT OpenCourseWare),train
+ocw_20,data/raw/ocw_pdf/ocw_20.pdf,The Beatles,real (MIT OpenCourseWare),test
+ocw_21,data/raw/ocw_pdf/ocw_21.pdf,Urban Transportation Planning,real (MIT OpenCourseWare),unlabelled
+ocw_22,data/raw/ocw_pdf/ocw_22.pdf,Game Design,real (MIT OpenCourseWare),unlabelled
+ocw_23,data/raw/ocw_pdf/ocw_23.pdf,Communication for Managers,real (MIT OpenCourseWare),unlabelled
+ocw_24,data/raw/ocw_pdf/ocw_24.pdf,Systems and Controls,real (MIT OpenCourseWare),train
+ocw_25,data/raw/ocw_pdf/ocw_25.pdf,Public Finance and Public Policy,real (MIT OpenCourseWare),train
+ocw_26,data/raw/ocw_pdf/ocw_26.pdf,Internal Combustion Engines,real (MIT OpenCourseWare),test
+ocw_27,data/raw/ocw_pdf/ocw_27.pdf,Communicating in American Culture(s),real (MIT OpenCourseWare),unlabelled
+ocw_28,data/raw/ocw_pdf/ocw_28.pdf,Introduction to Manufacturing Systems,real (MIT OpenCourseWare),train
+ocw_29,data/raw/ocw_pdf/ocw_29.pdf,Microeconomic Theory and Public Policy,real (MIT OpenCourseWare),unlabelled
+ocw_30,data/raw/ocw_pdf/ocw_30.pdf,Introduction to Phonology,real (MIT OpenCourseWare),test
+ocw_31,data/raw/ocw_pdf/ocw_31.pdf,Perception,real (MIT OpenCourseWare),train
+ocw_32,data/raw/ocw_pdf/ocw_32.pdf,Introduction to Solid-State Chemistry,real (MIT OpenCourseWare),unlabelled
+ocw_33,data/raw/ocw_pdf/ocw_33.pdf,Ethics of Technology,real (MIT OpenCourseWare),train
+ocw_34,data/raw/ocw_pdf/ocw_34.pdf,Mechatronics,real (MIT OpenCourseWare),unlabelled
+ocw_35,data/raw/ocw_pdf/ocw_35.pdf,Fundamentals of Program Analysis,real (MIT OpenCourseWare),train
+ocw_36,data/raw/ocw_pdf/ocw_36.pdf,Introduction to Western Music,real (MIT OpenCourseWare),unlabelled
+ocw_37,data/raw/ocw_pdf/ocw_37.pdf,"Magic, Science, and Religion",real (MIT OpenCourseWare),unlabelled
+ocw_38,data/raw/ocw_pdf/ocw_38.pdf,Inventing the Samurai,real (MIT OpenCourseWare),train
+ocw_39,data/raw/ocw_pdf/ocw_39.pdf,The Analytics Edge,real (MIT OpenCourseWare),train
+ocw_40,data/raw/ocw_pdf/ocw_40.pdf,"Gender, Health and Marginalization Through a Critical Feminist Lens",real (MIT OpenCourseWare),unlabelled
+syn_cs210,data/sample/CS210_Data_Structures.pdf,CS210 Data Structures,synthetic (hand-written demo),test
+syn_math241,data/sample/MATH241_Linear_Algebra.pdf,MATH241 Linear Algebra,synthetic (hand-written demo),test
+syn_arti250,data/sample/ARTI250_Intro_Machine_Learning.pdf,ARTI250 Intro to Machine Learning,synthetic (hand-written demo),test
+syn_phys102,data/sample/PHYS102_General_Physics_II.docx,PHYS102 General Physics II,synthetic (hand-written demo),test
+syn_engl205,data/sample/ENGL205_Technical_Writing.pdf,ENGL205 Technical Writing,synthetic (hand-written demo),test
+gen_01,data/training/generated_pdf/gen_01.pdf,Generated outline 1,synthetic (generated),train
+gen_02,data/training/generated_pdf/gen_02.pdf,Generated outline 2,synthetic (generated),train
+gen_03,data/training/generated_pdf/gen_03.pdf,Generated outline 3,synthetic (generated),train
+gen_04,data/training/generated_pdf/gen_04.pdf,Generated outline 4,synthetic (generated),train
+gen_05,data/training/generated_pdf/gen_05.pdf,Generated outline 5,synthetic (generated),train
+gen_06,data/training/generated_pdf/gen_06.pdf,Generated outline 6,synthetic (generated),train
+gen_07,data/training/generated_pdf/gen_07.pdf,Generated outline 7,synthetic (generated),train
+gen_08,data/training/generated_pdf/gen_08.pdf,Generated outline 8,synthetic (generated),train
+gen_09,data/training/generated_pdf/gen_09.pdf,Generated outline 9,synthetic (generated),train
+gen_10,data/training/generated_pdf/gen_10.pdf,Generated outline 10,synthetic (generated),train
+gen_11,data/training/generated_pdf/gen_11.pdf,Generated outline 11,synthetic (generated),train
+gen_12,data/training/generated_pdf/gen_12.pdf,Generated outline 12,synthetic (generated),train
+gen_13,data/training/generated_pdf/gen_13.pdf,Generated outline 13,synthetic (generated),train
+gen_14,data/training/generated_pdf/gen_14.pdf,Generated outline 14,synthetic (generated),train
+gen_15,data/training/generated_pdf/gen_15.pdf,Generated outline 15,synthetic (generated),train
+gen_16,data/training/generated_pdf/gen_16.pdf,Generated outline 16,synthetic (generated),train
+gen_17,data/training/generated_pdf/gen_17.pdf,Generated outline 17,synthetic (generated),train
+gen_18,data/training/generated_pdf/gen_18.pdf,Generated outline 18,synthetic (generated),train
+gen_19,data/training/generated_pdf/gen_19.pdf,Generated outline 19,synthetic (generated),train
+gen_20,data/training/generated_pdf/gen_20.pdf,Generated outline 20,synthetic (generated),train
+gen_21,data/training/generated_pdf/gen_21.pdf,Generated outline 21,synthetic (generated),train
+gen_22,data/training/generated_pdf/gen_22.pdf,Generated outline 22,synthetic (generated),train
+gen_23,data/training/generated_pdf/gen_23.pdf,Generated outline 23,synthetic (generated),train
+gen_24,data/training/generated_pdf/gen_24.pdf,Generated outline 24,synthetic (generated),train
+gen_25,data/training/generated_pdf/gen_25.pdf,Generated outline 25,synthetic (generated),train
+gen_26,data/training/generated_pdf/gen_26.pdf,Generated outline 26,synthetic (generated),train
+gen_27,data/training/generated_pdf/gen_27.pdf,Generated outline 27,synthetic (generated),train
+gen_28,data/training/generated_pdf/gen_28.pdf,Generated outline 28,synthetic (generated),train
+gen_29,data/training/generated_pdf/gen_29.pdf,Generated outline 29,synthetic (generated),train
+gen_30,data/training/generated_pdf/gen_30.pdf,Generated outline 30,synthetic (generated),train
+gen_31,data/training/generated_pdf/gen_31.pdf,Generated outline 31,synthetic (generated),train
+gen_32,data/training/generated_pdf/gen_32.pdf,Generated outline 32,synthetic (generated),train
+gen_33,data/training/generated_pdf/gen_33.pdf,Generated outline 33,synthetic (generated),train
+gen_34,data/training/generated_pdf/gen_34.pdf,Generated outline 34,synthetic (generated),train
+gen_35,data/training/generated_pdf/gen_35.pdf,Generated outline 35,synthetic (generated),train
+gen_36,data/training/generated_pdf/gen_36.pdf,Generated outline 36,synthetic (generated),train
+gen_37,data/training/generated_pdf/gen_37.pdf,Generated outline 37,synthetic (generated),train
+gen_38,data/training/generated_pdf/gen_38.pdf,Generated outline 38,synthetic (generated),train
+gen_39,data/training/generated_pdf/gen_39.pdf,Generated outline 39,synthetic (generated),train
+gen_40,data/training/generated_pdf/gen_40.pdf,Generated outline 40,synthetic (generated),train
+gen_41,data/training/generated_pdf/gen_41.pdf,Generated outline 41,synthetic (generated),train
+gen_42,data/training/generated_pdf/gen_42.pdf,Generated outline 42,synthetic (generated),train
+gen_43,data/training/generated_pdf/gen_43.pdf,Generated outline 43,synthetic (generated),train
+gen_44,data/training/generated_pdf/gen_44.pdf,Generated outline 44,synthetic (generated),train
+gen_45,data/training/generated_pdf/gen_45.pdf,Generated outline 45,synthetic (generated),train

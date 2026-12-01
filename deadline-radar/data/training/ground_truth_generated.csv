@@ -1,0 +1,507 @@
+doc_id,item,aliases,type,date,end_date,week,weight,evidence,notes
+gen_01,Lab 1,,Lab Assessment,,,,8,Lab 1 | 8%,generated
+gen_01,Course Project,,Project,,,,25,Course Project | 25%,generated
+gen_01,HW 2,,Assignment,,,,10,HW 2 | 10%,generated
+gen_01,Lab 3,,Lab Assessment,,,,6,Lab 3 | 6%,generated
+gen_01,Lab 2,,Lab Assessment,,,,10,Lab 2 | 10%,generated
+gen_01,HW 1,,Assignment,,,,12,HW 1 | 12%,generated
+gen_01,Short Quiz 1,,Quiz,,,,12,Short Quiz 1 | 12%,generated
+gen_01,Short Quiz 2,,Quiz,,,,12,Short Quiz 2 | 12%,generated
+gen_01,OSCE Practical,,Practical Exam,,,,5,OSCE Practical | 5%,generated
+gen_02,Assignment 1,,Assignment,,,4,5,Assignment 1 | 5% || 4 | Tools and techniques | Assignment 1; Assignment 2 due; Laboratory Report 3 (in class),generated
+gen_02,Assignment 2,,Assignment,,,4,2,Assignment 2 | 2% || 4 | Tools and techniques | Assignment 1; Assignment 2 due; Laboratory Report 3 (in class),generated
+gen_02,Laboratory Report 3,,Lab Assessment,,,4,8,Laboratory Report 3 | 8% || 4 | Tools and techniques | Assignment 1; Assignment 2 due; Laboratory Report 3 (in class),generated
+gen_02,Project Milestone,,Project,,,8,14,Project Milestone | 14% || 8 | Tools and techniques | Project Milestone due; Hour Exam (in class),generated
+gen_02,Hour Exam,,Midterm Exam,,,8,10,Hour Exam | 10% || 8 | Tools and techniques | Project Milestone due; Hour Exam (in class),generated
+gen_02,Assignment 4,,Assignment,,,10,7,Assignment 4 | 7% || 10 | Project work | Assignment 4 (in class),generated
+gen_02,Assignment 3,,Assignment,,,13,3,Assignment 3 | 3% || 13 | Revision | Assignment 3 due; Assignment 5,generated
+gen_02,Assignment 5,,Assignment,,,13,8,Assignment 5 | 8% || 13 | Revision | Assignment 3 due; Assignment 5,generated
+gen_02,Laboratory Report 1,,Lab Assessment,,,14,6,Laboratory Report 1 | 6% || 14 | Core concepts | Laboratory Report 1 due; Poster Presentation,generated
+gen_02,Poster Presentation,,Presentation,,,14,7,Poster Presentation | 7% || 14 | Core concepts | Laboratory Report 1 due; Poster Presentation,generated
+gen_02,Laboratory Report 2,,Lab Assessment,,,15,6,Laboratory Report 2 | 6% || 15 | Applications | Laboratory Report 2 due,generated
+gen_02,Final Exam,,Final Exam,,,,24,Final Exam | 24%,generated
+gen_03,Worksheet 2,,Assignment,2025-01-29,,3,21,Worksheet 2 | 21% | 29 January 2025 || January 26 | Advanced topics | Worksheet 2,generated
+gen_03,Worksheet 1,,Assignment,2025-02-09,,5,8,Worksheet 1 | 8% | 9/02/2025 || 9 Feb | Applications | Worksheet 1 (in class),generated
+gen_03,Final Presentation,,Presentation,2025-03-09,,9,21,Final Presentation | 21% | Sun 9 Mar 2025 || March 9 | Tools and techniques | Final Presentation (in class),generated
+gen_03,Weekly Reflections,,Coursework,2025-03-30,,12,12,Weekly Reflections | 12% | 30 Mar 2025 || March 30 | Tools and techniques | Weekly Reflections,generated
+gen_03,Final Examination,,Final Exam,2025-05-07,,17,38,"Final Examination | 38% | May 7, 2025",generated
+gen_04,Final Project,,Project,,,3,16,Final Project: 16% || Assignment due: Final Project,generated
+gen_04,Lab Report 2,,Lab Assessment,2025-09-17,,4,9,Lab Report 2 ... 9% || Lab Report 2 on 17 Sep 2025,generated
+gen_04,Pop Quiz 3,,Quiz,,,6,4,Pop Quiz 3 ... 4% || Pop Quiz 3 due,generated
+gen_04,Midterm Examination,,Midterm Exam,2025-10-12,,8,16,Midterm Examination: 16% || Midterm Examination on 12 Oct 2025,generated
+gen_04,Pop Quiz 2,,Quiz,2025-10-29,,10,8,Pop Quiz 2 ... 8% || Pop Quiz 2 on 2025-10-29,generated
+gen_04,Lab Report 3,,Lab Assessment,,,10,5,Lab Report 3 - 5% || Lab Report 3,generated
+gen_04,Presentation,,Presentation,,,10,5,Presentation - 5% || Assignment due: Presentation,generated
+gen_04,Pop Quiz 1,,Quiz,2025-11-11,,12,9,Pop Quiz 1: 9% || Pop Quiz 1 on 2025-11-11,generated
+gen_04,Lab Report 1,,Lab Assessment,,,12,4,Lab Report 1 ... 4% || Lab Report 1,generated
+gen_04,Comprehensive Final Exam,,Final Exam,,,,24,Comprehensive Final Exam (24%),generated
+gen_05,Programming Assignment 4,,Assignment,,,,7,Programming Assignment 4 | 7% || 12 | Project work | Programming Assignment 4; Mid-semester Exam due,generated
+gen_05,Mid-semester Exam,,Midterm Exam,,,,33,Mid-semester Exam | 33% || 12 | Project work | Programming Assignment 4; Mid-semester Exam due,generated
+gen_05,Programming Assignment 3,,Assignment,,,,13,Programming Assignment 3 | 13% || 22 | Foundations | Programming Assignment 3 due; Online Activities,generated
+gen_05,Online Activities,,Coursework,,,,10,Online Activities | 10% || 22 | Foundations | Programming Assignment 3 due; Online Activities,generated
+gen_05,Programming Assignment 1,,Assignment,,,,7,Programming Assignment 1 | 7% || 24 | Core concepts | Programming Assignment 1 due; Programming Assignment 2 due,generated
+gen_05,Programming Assignment 2,,Assignment,,,,9,Programming Assignment 2 | 9% || 24 | Core concepts | Programming Assignment 1 due; Programming Assignment 2 due,generated
+gen_05,Final Presentation,,Presentation,,,,5,Final Presentation | 5% || 28 | Revision | Final Presentation due,generated
+gen_05,Comprehensive Final Exam,,Final Exam,,,,16,Comprehensive Final Exam | 16% || 32 | Problem solving | Comprehensive Final Exam (in class),generated
+gen_06,Problem Set 2,,Assignment,,,,3,Problem Set 2: 3%,generated
+gen_06,Practical Examination,,Practical Exam,,,,6,Practical Examination (6%),generated
+gen_06,Project Milestone,,Project,,,,12,Project Milestone: 12%,generated
+gen_06,Problem Set 1,,Assignment,,,,7,Problem Set 1: 7%,generated
+gen_06,Midterm Exam,,Midterm Exam,,,,32,Midterm Exam (32%),generated
+gen_06,Quiz #2,,Quiz,,,,8,Quiz #2 - 8%,generated
+gen_06,Quiz #1,,Quiz,,,,5,Quiz #1 (5%),generated
+gen_06,Quiz #3,,Quiz,,,,7,Quiz #3 - 7%,generated
+gen_06,Final Test,,Final Exam,,,,20,Final Test: 20%,generated
+gen_07,Participation,,Coursework,,,,9,Participation (9%),generated
+gen_07,Short Quiz 2,,Quiz,,,,7,Short Quiz 2 (7%),generated
+gen_07,Lab Practical Exam,,Practical Exam,,,,2,Lab Practical Exam (2%),generated
+gen_07,Midterm 1,,Midterm Exam,,,,26,Midterm 1 ... 26%,generated
+gen_07,Midterm 2,,Midterm Exam,,,,11,Midterm 2 ... 11%,generated
+gen_07,Presentation,,Presentation,,,,7,Presentation - 7%,generated
+gen_07,Reading Response 2,,Assignment,,,,6,Reading Response 2: 6%,generated
+gen_07,Final Project,,Project,,,,18,Final Project ... 18%,generated
+gen_07,Short Quiz 1,,Quiz,,,,5,Short Quiz 1 (5%),generated
+gen_07,Reading Response 1,,Assignment,,,,9,Reading Response 1 - 9%,generated
+gen_08,Online Quiz 2,,Quiz,2025-09-11,,3,7,Online Quiz 2 | 7% | 11/09/2025 || 3 | Foundations | Online Quiz 2 due,generated
+gen_08,Coursework,,Coursework,2025-09-16,,4,10,Coursework | 10% | Tue 16 Sep 2025 || 4 | Guest lecture | Coursework,generated
+gen_08,Online Quiz 1,,Quiz,2025-09-23,,5,5,Online Quiz 1 | 5% | Tue 23 Sep 2025 || 5 | Design principles | Online Quiz 1 due; Reading Response 2 due,generated
+gen_08,Reading Response 2,,Assignment,2025-09-22,,5,4,Reading Response 2 | 4% | Mon 22 Sep 2025 || 5 | Design principles | Online Quiz 1 due; Reading Response 2 due,generated
+gen_08,Reading Response 4,,Assignment,2025-10-02,,6,7,Reading Response 4 | 7% | 2025-10-02 || 6 | Project work | Reading Response 4 due; Lab Assignment 1 (in class),generated
+gen_08,Lab Assignment 1,,Lab Assessment,2025-09-28,,6,3,Lab Assignment 1 | 3% | 28 September 2025 || 6 | Project work | Reading Response 4 due; Lab Assignment 1 (in class),generated
+gen_08,Exam 1,,Midterm Exam,2025-10-07,,7,12,"Exam 1 | 12% | October 7, 2025 || 7 | Revision | Exam 1 due",generated
+gen_08,Exam 2,,Midterm Exam,2025-10-13,,8,12,Exam 2 | 12% | 13/10/2025 || 8 | Applications | Exam 2 due,generated
+gen_08,Project Milestone 2,,Project,2025-11-04,,11,12,Project Milestone 2 | 12% | Tue 4 Nov 2025 || 11 | Case studies | Project Milestone 2,generated
+gen_08,Reading Response 3,,Assignment,2025-11-19,,13,4,"Reading Response 3 | 4% | Nov 19, 2025 || 13 | Core concepts | Reading Response 3; Lab Assignment 2",generated
+gen_08,Lab Assignment 2,,Lab Assessment,2025-11-20,,13,2,"Lab Assignment 2 | 2% | Nov 20, 2025 || 13 | Core concepts | Reading Response 3; Lab Assignment 2",generated
+gen_08,Reading Response 1,,Assignment,2025-11-24,,14,6,"Reading Response 1 | 6% | Monday, November 24, 2025 || 14 | Tools and techniques | Reading Response 1 due; Project Milestone 1",generated
+gen_08,Project Milestone 1,,Project,2025-11-27,,14,16,Project Milestone 1 | 16% | Thu 27 Nov 2025 || 14 | Tools and techniques | Reading Response 1 due; Project Milestone 1,generated
+gen_09,Lab Practical Exam,,Practical Exam,2025-01-22,,2,3,Lab Practical Exam | 3% | 22/01/2025 || 2 | Tools and techniques | Lab Practical Exam,generated
+gen_09,Reading Response 2,,Assignment,2025-01-29,,3,4,Reading Response 2 | 4% | 29 January 2025 || 3 | Advanced topics | Reading Response 2; Lab Assignment 1; Lab Assignment 3 due,generated
+gen_09,Lab Assignment 1,,Lab Assessment,2025-01-28,,3,4,Lab Assignment 1 | 4% | 28/01/2025 || 3 | Advanced topics | Reading Response 2; Lab Assignment 1; Lab Assignment 3 due,generated
+gen_09,Lab Assignment 3,,Lab Assessment,2025-01-29,,3,6,Lab Assignment 3 | 6% | Wed 29 Jan 2025 || 3 | Advanced topics | Reading Response 2; Lab Assignment 1; Lab Assignment 3 due,generated
+gen_09,Quiz 2,,Quiz,2025-02-17,,6,5,Quiz 2 | 5% | Mon 17 Feb 2025 || 6 | Project work | Quiz 2 (in class); Midterm 1 due; Lab Assignment 2 (in class),generated
+gen_09,Midterm 1,,Midterm Exam,2025-02-17,,6,17,"Midterm 1 | 17% | Feb 17, 2025 || 6 | Project work | Quiz 2 (in class); Midterm 1 due; Lab Assignment 2 (in class)",generated
+gen_09,Lab Assignment 2,,Lab Assessment,2025-02-18,,6,1,"Lab Assignment 2 | 1% | February 18, 2025 || 6 | Project work | Quiz 2 (in class); Midterm 1 due; Lab Assignment 2 (in class)",generated
+gen_09,Reading Response 3,,Assignment,2025-02-26,,7,4,Reading Response 3 | 4% | 26 Feb 2025 || 7 | Data and evidence | Reading Response 3 (in class); Reading Response 4 due,generated
+gen_09,Reading Response 4,,Assignment,2025-02-25,,7,1,Reading Response 4 | 1% | 25 February 2025 || 7 | Data and evidence | Reading Response 3 (in class); Reading Response 4 due,generated
+gen_09,Midterm 2,,Midterm Exam,2025-03-12,,9,14,Midterm 2 | 14% | 12/03/2025 || 9 | Review session | Midterm 2 (in class),generated
+gen_09,Quiz 1,,Quiz,2025-03-19,,10,2,"Quiz 1 | 2% | March 19, 2025 || 10 | Tools and techniques | Quiz 1 due",generated
+gen_09,Quiz 3,,Quiz,2025-03-26,,11,6,"Quiz 3 | 6% | Wednesday, March 26, 2025 || 11 | Modelling | Quiz 3 (in class)",generated
+gen_09,Reading Response 1,,Assignment,2025-04-02,,12,6,"Reading Response 1 | 6% | Apr 2, 2025 || 12 | Revision | Reading Response 1; Peer Evaluation",generated
+gen_09,Peer Evaluation,,Other,2025-04-03,,12,2,Peer Evaluation | 2% | 3 Apr 2025 || 12 | Revision | Reading Response 1; Peer Evaluation,generated
+gen_09,Group Presentation,,Presentation,2025-04-24,,15,6,"Group Presentation | 6% | Apr 24, 2025 || 15 | Introduction | Group Presentation (in class); Participation due",generated
+gen_09,Participation,,Coursework,2025-04-20,,15,2,Participation | 2% | Sun 20 Apr 2025 || 15 | Introduction | Group Presentation (in class); Participation due,generated
+gen_09,Final Test,,Final Exam,2025-05-08,,17,17,Final Test | 17% | 8 May 2025,generated
+gen_10,Homework 3,,Assignment,,,3,5,Homework 3: 5% || Homework 3 due,generated
+gen_10,Homework 2,,Assignment,,,4,2,Homework 2 - 2% || Assignment due: Homework 2,generated
+gen_10,Project Milestone 2,,Project,,,4,6,Project Milestone 2 (6%) || Project Milestone 2,generated
+gen_10,Lab Report 3,,Lab Assessment,2025-09-14,,4,4,Lab Report 3 ... 4% || Lab Report 3 on 14 September 2025,generated
+gen_10,In-class Quiz 2,,Quiz,,,5,7,In-class Quiz 2 ... 7% || Assignment due: In-class Quiz 2,generated
+gen_10,Practical Test,,Practical Exam,,,6,4,Practical Test ... 4% || Practical Test,generated
+gen_10,Lab Report 2,,Lab Assessment,,,6,2,Lab Report 2: 2% || Lab Report 2,generated
+gen_10,In-class Quiz 1,,Quiz,,,8,8,In-class Quiz 1 (8%) || In-class Quiz 1,generated
+gen_10,In-class Quiz 3,,Quiz,2025-10-16,,8,7,"In-class Quiz 3 ... 7% || In-class Quiz 3 on Oct 16, 2025",generated
+gen_10,Project Milestone 1,,Project,,,9,12,Project Milestone 1: 12% || Assignment due: Project Milestone 1,generated
+gen_10,Poster Presentation,,Presentation,,,9,4,Poster Presentation: 4% || Poster Presentation,generated
+gen_10,Homework 5,,Assignment,,,11,7,Homework 5 (7%) || Homework 5 due,generated
+gen_10,Class Participation,,Coursework,,,11,7,Class Participation ... 7% || Class Participation due,generated
+gen_10,Homework 1,,Assignment,,,12,8,Homework 1 - 8% || Homework 1,generated
+gen_10,Lab Report 1,,Lab Assessment,,,14,8,Lab Report 1 ... 8% || Lab Report 1,generated
+gen_10,Homework 4,,Assignment,,,15,3,Homework 4 - 3% || Assignment due: Homework 4,generated
+gen_10,Comprehensive Final Exam,,Final Exam,,,,6,Comprehensive Final Exam - 6%,generated
+gen_11,Quiz 3,,Quiz,,,,4,The Quiz 3 is worth 4% of the final grade. || 31 August | Data and evidence | Quiz 3; Practical Test due,generated
+gen_11,Practical Test,,Practical Exam,,,,8,Practical Test counts for 8% of the course mark. || 31 August | Data and evidence | Quiz 3; Practical Test due,generated
+gen_11,Quiz 1,,Quiz,,,,2,"Quiz 1 (2%) assesses the material covered in class. || Sun, Sep 7 | Guest lecture | Quiz 1 (in class)",generated
+gen_11,Coursework,,Coursework,,,,8,Coursework (8%) assesses the material covered in class. || September 14 | Problem solving | Coursework due,generated
+gen_11,Written Assignment 1,,Assignment,,,,7,Written Assignment 1 (7%) assesses the material covered in class. || 21 Sep | Review session | Written Assignment 1 due; Written Assignment 3 (in class); Project Milestone 2 (in class),generated
+gen_11,Written Assignment 3,,Assignment,,,,2,Written Assignment 3 (2%) assesses the material covered in class. || 21 Sep | Review session | Written Assignment 1 due; Written Assignment 3 (in class); Project Milestone 2 (in class),generated
+gen_11,Project Milestone 2,,Project,2025-09-25,,5,13,"Project Milestone 2 will be posted on Thu 11 Sep 2025 and is due on Sep 25, 2025 (13%). || 21 Sep | Review session | Written Assignment 1 due; Written Assignment 3 (in class); Project Milestone 2 (in class)",generated
+gen_11,Midterm,,Midterm Exam,,,,9,There will be a midterm worth 9% of the grade. || Oct 5 | Case studies | Midterm due,generated
+gen_11,Quiz 2,,Quiz,,,,7,"There will be a quiz 2 worth 7% of the grade. || Sun, Nov 9 | Revision | Quiz 2 due",generated
+gen_11,Quiz 4,,Quiz,,,,6,Quiz 4 (6%) assesses the material covered in class. || 23 November | Data and evidence | Quiz 4 (in class); Written Assignment 2 (in class),generated
+gen_11,Written Assignment 2,,Assignment,2025-11-27,,14,4,"Written Assignment 2 will be posted on 19 Nov 2025 and is due on Thursday, November 27, 2025 (4%). || 23 November | Data and evidence | Quiz 4 (in class); Written Assignment 2 (in class)",generated
+gen_11,Project Milestone 1,,Project,,,,16,Project Milestone 1 counts for 16% of the course mark. || Nov 30 | Introduction | Project Milestone 1; Project Presentation due,generated
+gen_11,Project Presentation,,Presentation,,,,8,Project Presentation (8%) assesses the material covered in class. || Nov 30 | Introduction | Project Milestone 1; Project Presentation due,generated
+gen_11,Final Test,,Final Exam,,,,6,Final Test (6%) assesses the material covered in class. || Dec 7 | Foundations | Final Test due,generated
+gen_12,Tutorial Participation,,Coursework,2025-01-21,,2,1,"Tutorial Participation | 1% | Tuesday, January 21, 2025 || 2 | Design principles | Tutorial Participation due",generated
+gen_12,Reading Response 3,,Assignment,2025-01-29,,3,3,"Reading Response 3 | 3% | Wednesday, January 29, 2025 || 3 | Core concepts | Reading Response 3 due; Presentation due",generated
+gen_12,Presentation,,Presentation,2025-01-29,,3,2,"Presentation | 2% | Jan 29, 2025 || 3 | Core concepts | Reading Response 3 due; Presentation due",generated
+gen_12,Online Quiz 2,,Quiz,2025-02-03,,4,6,"Online Quiz 2 | 6% | Monday, February 3, 2025 || 4 | Design principles | Online Quiz 2 due",generated
+gen_12,Online Quiz 3,,Quiz,2025-03-06,,8,2,Online Quiz 3 | 2% | 6/03/2025 || 8 | Problem solving | Online Quiz 3 (in class); Project Milestone 1; Hour Exam 1 due,generated
+gen_12,Project Milestone 1,,Project,2025-03-02,,8,8,Project Milestone 1 | 8% | 2025-03-02 || 8 | Problem solving | Online Quiz 3 (in class); Project Milestone 1; Hour Exam 1 due,generated
+gen_12,Hour Exam 1,,Midterm Exam,2025-03-06,,8,11,Hour Exam 1 | 11% | 6 Mar 2025 || 8 | Problem solving | Online Quiz 3 (in class); Project Milestone 1; Hour Exam 1 due,generated
+gen_12,Online Quiz 1,,Quiz,2025-03-12,,9,5,Online Quiz 1 | 5% | 2025-03-12 || 9 | Foundations | Online Quiz 1 due; Project Milestone 2 due,generated
+gen_12,Project Milestone 2,,Project,2025-03-09,,9,23,Project Milestone 2 | 23% | 9 March 2025 || 9 | Foundations | Online Quiz 1 due; Project Milestone 2 due,generated
+gen_12,Reading Response 1,,Assignment,2025-03-20,,10,3,"Reading Response 1 | 3% | Mar 20, 2025 || 10 | Problem solving | Reading Response 1 (in class); Hour Exam 2 (in class)",generated
+gen_12,Hour Exam 2,,Midterm Exam,2025-03-19,,10,11,"Hour Exam 2 | 11% | Mar 19, 2025 || 10 | Problem solving | Reading Response 1 (in class); Hour Exam 2 (in class)",generated
+gen_12,Online Quiz 4,,Quiz,2025-04-07,,13,2,Online Quiz 4 | 2% | 7 Apr 2025 || 13 | Introduction | Online Quiz 4 due,generated
+gen_12,Reading Response 2,,Assignment,2025-04-22,,15,4,Reading Response 2 | 4% | 2025-04-22 || 15 | Foundations | Reading Response 2 due; Reading Response 4 due,generated
+gen_12,Reading Response 4,,Assignment,2025-04-20,,15,8,Reading Response 4 | 8% | 2025-04-20 || 15 | Foundations | Reading Response 2 due; Reading Response 4 due,generated
+gen_12,Comprehensive Final Exam,,Final Exam,2025-05-06,,17,11,Comprehensive Final Exam | 11% | 6 May 2025,generated
+gen_13,Online Quiz 1,,Quiz,,,,5,Online Quiz 1 | 5% || 8 | Modelling | Online Quiz 1 due,generated
+gen_13,Lab Assignment 2,,Lab Assessment,,,,8,Lab Assignment 2 | 8% || 10 | Advanced topics | Lab Assignment 2 (in class),generated
+gen_13,Homework 1,,Assignment,,,,7,Homework 1 | 7% || 12 | Problem solving | Homework 1; Lab Assignment 1 due,generated
+gen_13,Lab Assignment 1,,Lab Assessment,,,,8,Lab Assignment 1 | 8% || 12 | Problem solving | Homework 1; Lab Assignment 1 due,generated
+gen_13,Homework 2,,Assignment,,,,8,Homework 2 | 8% || 16 | Data and evidence | Homework 2 due,generated
+gen_13,Mid-term Test,,Midterm Exam,,,,14,Mid-term Test | 14% || 18 | Case studies | Mid-term Test,generated
+gen_13,Project Progress Report,,Project,,,,14,Project Progress Report | 14% || 24 | Revision | Project Progress Report,generated
+gen_13,Online Quiz 2,,Quiz,,,,2,Online Quiz 2 | 2% || 26 | Review session | Online Quiz 2 due,generated
+gen_13,Attendance and Participation,,Coursework,,,,7,Attendance and Participation | 7% || 28 | Modelling | Attendance and Participation (in class),generated
+gen_13,Homework 3,,Assignment,,,,3,Homework 3 | 3% || 30 | Design principles | Homework 3 due,generated
+gen_13,Comprehensive Final Exam,,Final Exam,,,,24,Comprehensive Final Exam | 24% || 32 | Tools and techniques | Comprehensive Final Exam due,generated
+gen_14,Essay 2,,Assignment,,,,2,The Essay 2 is worth 2% of the final grade. || August 30 | Data and evidence | Essay 2 (in class),generated
+gen_14,Participation,,Coursework,,,,9,The Participation is worth 9% of the final grade. || September 6 | Core concepts | Participation (in class),generated
+gen_14,Essay 1,,Assignment,2026-09-14,,4,5,Essay 1 will be posted on 7 Sep 2026 and is due on 14 September 2026 (5%). || 13 September | Tools and techniques | Essay 1,generated
+gen_14,Mid-term Test,,Midterm Exam,,,,25,Mid-term Test (25%) assesses the material covered in class. || 18 October | Review session | Mid-term Test due,generated
+gen_14,Oral Presentation,,Presentation,2026-11-01,,11,5,"Oral Presentation is released on Thursday, October 22, 2026 and must be submitted by 1 November 2026; it is worth 5%. || Nov 1 | Introduction | Oral Presentation (in class)",generated
+gen_14,Project Milestone 2,,Project,2026-11-16,,13,25,"Project Milestone 2 is released on 2026-11-08 and must be submitted by Nov 16, 2026; it is worth 25%. || 15 November | Review session | Project Milestone 2 due",generated
+gen_14,Project Milestone 1,,Project,,,,29,Project Milestone 1 (29%) assesses the material covered in class. || 29 Nov | Advanced topics | Project Milestone 1 due,generated
+gen_15,Lab Report 1,,Lab Assessment,,,3,2,Lab Report 1 | 2% || Lab Report 1,generated
+gen_15,Project Milestone 2,,Project,,,5,12,Project Milestone 2 | 12% || Assignment due: Project Milestone 2,generated
+gen_15,Weekly Reflections,,Coursework,,,5,7,Weekly Reflections | 7% || Assignment due: Weekly Reflections,generated
+gen_15,Quiz 2,,Quiz,,,7,3,Quiz 2 | 3% || Assignment due: Quiz 2,generated
+gen_15,Mid-semester Exam,,Midterm Exam,2026-02-25,,7,15,"Mid-semester Exam | 15% || Mid-semester Exam on February 25, 2026",generated
+gen_15,Essay 2,,Assignment,,,8,7,Essay 2 | 7% || Essay 2,generated
+gen_15,Quiz 1,,Quiz,,,9,2,Quiz 1 | 2% || Assignment due: Quiz 1,generated
+gen_15,Essay 1,,Assignment,,,10,8,Essay 1 | 8% || Essay 1,generated
+gen_15,Quiz 4,,Quiz,2026-03-23,,11,3,"Quiz 4 | 3% || Quiz 4 on Monday, March 23, 2026",generated
+gen_15,Project Milestone 1,,Project,2026-03-31,,12,12,"Project Milestone 1 | 12% || Project Milestone 1 on Mar 31, 2026",generated
+gen_15,Oral Presentation,,Presentation,,,13,3,Oral Presentation | 3% || Oral Presentation,generated
+gen_15,Quiz 3,,Quiz,2026-04-12,,14,2,Quiz 3 | 2% || Quiz 3 on 2026-04-12,generated
+gen_15,Lab Report 2,,Lab Assessment,,,14,6,Lab Report 2 | 6% || Assignment due: Lab Report 2,generated
+gen_15,Final Examination,,Final Exam,,,,18,Final Examination | 18%,generated
+gen_16,Assignment 3,,Assignment,,,3,2,Assignment 3 ... 2% || 3 | Review session | Assignment 3 due,generated
+gen_16,Assignment 4,,Assignment,,,4,6,Assignment 4 (6%) || 4 | Introduction | Assignment 4 (in class),generated
+gen_16,Assignment 2,,Assignment,,,6,8,Assignment 2 (8%) || 6 | Revision | Assignment 2 due,generated
+gen_16,Assignment 5,,Assignment,,,8,8,Assignment 5 - 8% || 8 | Revision | Assignment 5 due; OSCE Practical due,generated
+gen_16,OSCE Practical,,Practical Exam,,,8,4,OSCE Practical - 4% || 8 | Revision | Assignment 5 due; OSCE Practical due,generated
+gen_16,Group Project,,Project,,,9,20,Group Project ... 20% || 9 | Core concepts | Group Project (in class),generated
+gen_16,Exam,,Midterm Exam,,,10,13,Exam ... 13% || 10 | Data and evidence | Exam (in class); Lab Quiz 2 due,generated
+gen_16,Lab Quiz 2,,Lab Assessment,,,10,3,Lab Quiz 2 - 3% || 10 | Data and evidence | Exam (in class); Lab Quiz 2 due,generated
+gen_16,Assignment 1,,Assignment,,,14,7,Assignment 1 - 7% || 14 | Foundations | Assignment 1 due; Lab Quiz 1 due,generated
+gen_16,Lab Quiz 1,,Lab Assessment,,,14,6,Lab Quiz 1 (6%) || 14 | Foundations | Assignment 1 due; Lab Quiz 1 due,generated
+gen_16,Final Examination,,Final Exam,,,,23,Final Examination (23%),generated
+gen_17,Assignment 1,,Assignment,,,,6,Assignment 1 counts for 6% of the course mark.,generated
+gen_17,Quiz #3,,Quiz,,,,4,There will be a quiz #3 worth 4% of the grade.,generated
+gen_17,Assignment 3,,Assignment,,,,7,There will be a assignment 3 worth 7% of the grade.,generated
+gen_17,Participation,,Coursework,,,,8,There will be a participation worth 8% of the grade.,generated
+gen_17,Assignment 5,,Assignment,,,,5,There will be a assignment 5 worth 5% of the grade.,generated
+gen_17,Capstone Project Report,,Project,,,,8,There will be a capstone project report worth 8% of the grade.,generated
+gen_17,Assignment 4,,Assignment,2025-10-21,,9,5,Assignment 4 will be posted on 7/10/2025 and is due on Tue 21 Oct 2025 (5%).,generated
+gen_17,Mid-term Test,,Midterm Exam,,,,19,Mid-term Test counts for 19% of the course mark.,generated
+gen_17,Practical Examination,,Practical Exam,,,,5,The Practical Examination is worth 5% of the final grade.,generated
+gen_17,Lab Assignment 1,,Lab Assessment,2025-10-28,,10,4,Lab Assignment 1 will be posted on 21 Oct 2025 and is due on 28 Oct 2025 (4%).,generated
+gen_17,Group Presentation,,Presentation,,,,5,The Group Presentation is worth 5% of the final grade.,generated
+gen_17,Lab Assignment 2,,Lab Assessment,,,,3,The Lab Assignment 2 is worth 3% of the final grade.,generated
+gen_17,Quiz #1,,Quiz,,,,5,Quiz #1 (5%) assesses the material covered in class.,generated
+gen_17,Assignment 2,,Assignment,,,,7,There will be a assignment 2 worth 7% of the grade.,generated
+gen_17,Quiz #2,,Quiz,,,,4,The Quiz #2 is worth 4% of the final grade.,generated
+gen_17,Final Exam,,Final Exam,,,,5,Final Exam (5%) assesses the material covered in class.,generated
+gen_18,In-class Quiz 3,,Quiz,,,2,5,In-class Quiz 3 (5%) || Assignment due: In-class Quiz 3,generated
+gen_18,Midterm Exam,,Midterm Exam,,,6,25,Midterm Exam ... 25% || Midterm Exam due,generated
+gen_18,In-class Quiz 1,,Quiz,2025-10-07,,7,8,"In-class Quiz 1 (8%) || In-class Quiz 1 on Oct 7, 2025",generated
+gen_18,In-class Quiz 2,,Quiz,,,11,7,In-class Quiz 2 (7%) || In-class Quiz 2 due,generated
+gen_18,Written Assignment 1,,Assignment,2025-11-11,,12,3,Written Assignment 1 - 3% || Written Assignment 1 on Tue 11 Nov 2025,generated
+gen_18,Practical Exam,,Practical Exam,,,12,8,Practical Exam - 8% || Practical Exam due,generated
+gen_18,Written Assignment 2,,Assignment,,,13,7,Written Assignment 2: 7% || Written Assignment 2,generated
+gen_18,Attendance and Participation,,Coursework,2025-11-18,,13,14,Attendance and Participation (14%) || Attendance and Participation on 18/11/2025,generated
+gen_18,Mid-semester Check-in,,Other,,,13,8,Mid-semester Check-in ... 8% || Mid-semester Check-in due,generated
+gen_18,Final Test,,Final Exam,2025-12-10,,16,15,Final Test: 15% || Final Test on 2025-12-10,generated
+gen_19,Online Quiz 2,,Quiz,,,,16,Online Quiz 2 counts for 16% of the course mark.,generated
+gen_19,Case Study 3,,Assignment,,,,10,Case Study 3 (10%) assesses the material covered in class.,generated
+gen_19,Online Quiz 1,,Quiz,2026-09-20,,5,10,"Online Quiz 1 is released on 13 September 2026 and must be submitted by Sunday, September 20, 2026; it is worth 10%.",generated
+gen_19,Case Study 2,,Assignment,,,,6,The Case Study 2 is worth 6% of the final grade.,generated
+gen_19,Exam,,Midterm Exam,2026-09-30,,6,24,"Exam will be posted on Friday, September 18, 2026 and is due on Wednesday, September 30, 2026 (24%).",generated
+gen_19,Case Study 1,,Assignment,,,,6,There will be a case study 1 worth 6% of the grade.,generated
+gen_19,OSCE Practical,,Practical Exam,,,,10,OSCE Practical counts for 10% of the course mark.,generated
+gen_19,Final Test,,Final Exam,,,,18,Final Test (18%) assesses the material covered in class.,generated
+gen_20,Seminar Presentation,,Presentation,2026-10-06,,7,10,Seminar Presentation | 10% | 6 Oct 2026 || 14 | Introduction | Seminar Presentation due,generated
+gen_20,Programming Assignment 2,,Assignment,2026-10-18,,9,10,Programming Assignment 2 | 10% | 2026-10-18 || 18 | Revision | Programming Assignment 2 due,generated
+gen_20,Programming Assignment 1,,Assignment,2026-10-28,,10,18,Programming Assignment 1 | 18% | 28 Oct 2026 || 20 | Design principles | Programming Assignment 1 due,generated
+gen_20,Project Progress Report,,Project,2026-11-25,,14,31,"Project Progress Report | 31% | Wednesday, November 25, 2026 || 28 | Modelling | Project Progress Report (in class)",generated
+gen_20,Final Test,,Final Exam,2026-12-14,,17,31,Final Test | 31% | 14 Dec 2026,generated
+gen_21,Course Project,,Project,,,2,24,Course Project ... 24% || 2 | Advanced topics | Course Project due; Lab Quiz 2 (in class),generated
+gen_21,Lab Quiz 2,,Lab Assessment,,,2,9,Lab Quiz 2: 9% || 2 | Advanced topics | Course Project due; Lab Quiz 2 (in class),generated
+gen_21,Homework 1,,Assignment,,,5,2,Homework 1: 2% || 5 | Advanced topics | Homework 1,generated
+gen_21,Midterm 2,,Midterm Exam,,,6,7,Midterm 2 (7%) || 6 | Data and evidence | Midterm 2 due,generated
+gen_21,Midterm 1,,Midterm Exam,,,8,10,Midterm 1 - 10% || 8 | Foundations | Midterm 1 due,generated
+gen_21,Homework 3,,Assignment,,,9,2,Homework 3: 2% || 9 | Applications | Homework 3 due,generated
+gen_21,Online Quiz 3,,Quiz,,,10,6,Online Quiz 3 ... 6% || 10 | Review session | Online Quiz 3 (in class),generated
+gen_21,Online Quiz 2,,Quiz,,,11,7,Online Quiz 2 (7%) || 11 | Foundations | Online Quiz 2; Lab Quiz 3 due,generated
+gen_21,Lab Quiz 3,,Lab Assessment,,,11,6,Lab Quiz 3 ... 6% || 11 | Foundations | Online Quiz 2; Lab Quiz 3 due,generated
+gen_21,Online Quiz 1,,Quiz,,,14,6,Online Quiz 1: 6% || 14 | Advanced topics | Online Quiz 1 due; Poster Presentation due,generated
+gen_21,Poster Presentation,,Presentation,,,14,7,Poster Presentation ... 7% || 14 | Advanced topics | Online Quiz 1 due; Poster Presentation due,generated
+gen_21,Homework 2,,Assignment,,,15,8,Homework 2 (8%) || 15 | Foundations | Homework 2 (in class); Lab Quiz 1 due,generated
+gen_21,Lab Quiz 1,,Lab Assessment,,,15,6,Lab Quiz 1 (6%) || 15 | Foundations | Homework 2 (in class); Lab Quiz 1 due,generated
+gen_22,Group Presentation,,Presentation,2026-09-02,,2,6,Group Presentation | 6% | 2 Sep 2026 || Aug 30 | Applications | Group Presentation,generated
+gen_22,Reading Response 1,,Assignment,2026-09-16,,4,4,"Reading Response 1 | 4% | 16/09/2026 || Sun, Sep 13 | Design principles | Reading Response 1",generated
+gen_22,In-class Quiz 2,,Quiz,2026-09-29,,6,3,In-class Quiz 2 | 3% | 29 September 2026 || 27 Sep | Applications | In-class Quiz 2 due,generated
+gen_22,Reading Response 2,,Assignment,2026-10-06,,7,6,"Reading Response 2 | 6% | Tuesday, October 6, 2026 || Oct 4 | Foundations | Reading Response 2 (in class); Project Milestone 2 (in class)",generated
+gen_22,Project Milestone 2,,Project,2026-10-07,,7,12,"Project Milestone 2 | 12% | Wednesday, October 7, 2026 || Oct 4 | Foundations | Reading Response 2 (in class); Project Milestone 2 (in class)",generated
+gen_22,In-class Quiz 4,,Quiz,2026-10-20,,9,5,"In-class Quiz 4 | 5% | Oct 20, 2026 || 18 Oct | Tools and techniques | In-class Quiz 4 (in class); Midterm due",generated
+gen_22,Midterm,,Midterm Exam,2026-10-20,,9,9,Midterm | 9% | Tue 20 Oct 2026 || 18 Oct | Tools and techniques | In-class Quiz 4 (in class); Midterm due,generated
+gen_22,Lab 1,,Lab Assessment,2026-10-26,,10,6,Lab 1 | 6% | Mon 26 Oct 2026 || 25 Oct | Foundations | Lab 1 due,generated
+gen_22,In-class Quiz 1,,Quiz,2026-11-02,,11,4,"In-class Quiz 1 | 4% | Monday, November 2, 2026 || November 1 | Review session | In-class Quiz 1 (in class); In-class Quiz 3 due; Project Milestone 1 due",generated
+gen_22,In-class Quiz 3,,Quiz,2026-11-02,,11,6,"In-class Quiz 3 | 6% | Monday, November 2, 2026 || November 1 | Review session | In-class Quiz 1 (in class); In-class Quiz 3 due; Project Milestone 1 due",generated
+gen_22,Project Milestone 1,,Project,2026-11-02,,11,9,"Project Milestone 1 | 9% | November 2, 2026 || November 1 | Review session | In-class Quiz 1 (in class); In-class Quiz 3 due; Project Milestone 1 due",generated
+gen_22,Lab 2,,Lab Assessment,2026-11-12,,12,6,Lab 2 | 6% | 2026-11-12 || 8 November | Introduction | Lab 2 due,generated
+gen_22,Reading Response 3,,Assignment,2026-11-18,,13,6,"Reading Response 3 | 6% | Nov 18, 2026 || Nov 15 | Problem solving | Reading Response 3; Peer Evaluation",generated
+gen_22,Peer Evaluation,,Other,2026-11-16,,13,6,"Peer Evaluation | 6% | Nov 16, 2026 || Nov 15 | Problem solving | Reading Response 3; Peer Evaluation",generated
+gen_22,Final Exam,,Final Exam,2026-12-10,,16,12,Final Exam | 12% | 2026-12-10 || Dec 6 | Advanced topics | Final Exam,generated
+gen_23,Class Participation,,Coursework,2026-01-21,,2,8,Class Participation | 8% | Wed 21 Jan 2026 || Class Participation,generated
+gen_23,OSCE Practical,,Practical Exam,2026-02-02,,4,4,OSCE Practical | 4% | 2 February 2026 || OSCE Practical on 2 Feb 2026,generated
+gen_23,Hour Exam,,Midterm Exam,2026-02-26,,7,17,"Hour Exam | 17% | Feb 26, 2026 || Assignment due: Hour Exam",generated
+gen_23,Lab Assignment 1,,Lab Assessment,2026-02-25,,7,6,"Lab Assignment 1 | 6% | February 25, 2026 || Lab Assignment 1 due",generated
+gen_23,Case Study 1,,Assignment,2026-03-04,,8,10,Case Study 1 | 10% | 4 Mar 2026 || Case Study 1,generated
+gen_23,Project Milestone 1,,Project,2026-03-02,,8,9,"Project Milestone 1 | 9% | 2/03/2026 || Project Milestone 1 on Mar 2, 2026",generated
+gen_23,Project Milestone 2,,Project,2026-03-12,,9,13,"Project Milestone 2 | 13% | March 12, 2026 || Assignment due: Project Milestone 2",generated
+gen_23,Case Study 2,,Assignment,2026-03-23,,11,4,Case Study 2 | 4% | 23/03/2026 || Case Study 2,generated
+gen_23,Case Study 3,,Assignment,2026-03-25,,11,6,Case Study 3 | 6% | 25 Mar 2026 || Assignment due: Case Study 3,generated
+gen_23,Lab Assignment 2,,Lab Assessment,2026-03-22,,11,10,Lab Assignment 2 | 10% | 22/03/2026 || Assignment due: Lab Assignment 2,generated
+gen_23,Lab Assignment 3,,Lab Assessment,2026-04-21,,15,4,Lab Assignment 3 | 4% | 21 April 2026 || Lab Assignment 3,generated
+gen_23,Comprehensive Final Exam,,Final Exam,2026-05-05,,17,9,Comprehensive Final Exam | 9% | Tue 5 May 2026,generated
+gen_24,Project Milestone 2,,Project,2026-08-30,,2,19,"Project Milestone 2 will be posted on 17/08/2026 and is due on 30 Aug 2026 (19%). || Sun, Aug 30 | Data and evidence | Project Milestone 2 (in class)",generated
+gen_24,Quiz #1,,Quiz,2026-09-23,,5,6,"Quiz #1 will be posted on Sep 10, 2026 and is due on Sep 23, 2026 (6%). || Sun, Sep 20 | Guest lecture | Quiz #1",generated
+gen_24,Quiz #2,,Quiz,,,,4,Quiz #2 counts for 4% of the course mark. || 27 Sep | Data and evidence | Quiz #2 (in class),generated
+gen_24,Case Study 1,,Assignment,2026-10-08,,7,6,Case Study 1 is released on 29 Sep 2026 and must be submitted by Thu 8 Oct 2026; it is worth 6%. || October 4 | Problem solving | Case Study 1; Hour Exam 2 due,generated
+gen_24,Hour Exam 2,,Midterm Exam,,,,12,The Hour Exam 2 is worth 12% of the final grade. || October 4 | Problem solving | Case Study 1; Hour Exam 2 due,generated
+gen_24,Project Presentation,,Presentation,2026-10-12,,8,4,Project Presentation will be posted on 29 September 2026 and is due on Mon 12 Oct 2026 (4%). || October 11 | Advanced topics | Project Presentation,generated
+gen_24,Hour Exam 1,,Midterm Exam,,,,15,"Hour Exam 1 counts for 15% of the course mark. || Sun, Oct 18 | Modelling | Hour Exam 1 due; Practical Exam due",generated
+gen_24,Practical Exam,,Practical Exam,,,,2,"The Practical Exam is worth 2% of the final grade. || Sun, Oct 18 | Modelling | Hour Exam 1 due; Practical Exam due",generated
+gen_24,Case Study 2,,Assignment,,,,6,"Case Study 2 counts for 6% of the course mark. || Sun, Nov 1 | Review session | Case Study 2; Case Study 3 due",generated
+gen_24,Case Study 3,,Assignment,,,,3,"The Case Study 3 is worth 3% of the final grade. || Sun, Nov 1 | Review session | Case Study 2; Case Study 3 due",generated
+gen_24,Project Milestone 1,,Project,,,,5,There will be a project milestone 1 worth 5% of the grade. || November 8 | Design principles | Project Milestone 1 due,generated
+gen_24,Class Participation,,Coursework,2026-11-16,,13,6,Class Participation is released on Tue 3 Nov 2026 and must be submitted by 16 Nov 2026; it is worth 6%. || November 15 | Guest lecture | Class Participation due,generated
+gen_24,Case Study 4,,Assignment,,,,6,The Case Study 4 is worth 6% of the final grade. || Nov 22 | Applications | Case Study 4 due,generated
+gen_24,Quiz #3,,Quiz,,,,6,There will be a quiz #3 worth 6% of the grade. || November 29 | Project work | Quiz #3 due,generated
+gen_25,Lab Report 3,,Lab Assessment,,,,10,Lab Report 3 ... 10% || 6 | Case studies | Lab Report 3 (in class),generated
+gen_25,Quiz 1,,Quiz,,,,7,Quiz 1: 7% || 8 | Case studies | Quiz 1 due; Quiz 2 (in class),generated
+gen_25,Quiz 2,,Quiz,,,,6,Quiz 2: 6% || 8 | Case studies | Quiz 1 due; Quiz 2 (in class),generated
+gen_25,Lab Report 2,,Lab Assessment,,,,11,Lab Report 2 - 11% || 12 | Guest lecture | Lab Report 2 (in class),generated
+gen_25,Course Project,,Project,,,,25,Course Project: 25% || 26 | Revision | Course Project (in class); Attendance and Participation (in class),generated
+gen_25,Attendance and Participation,,Coursework,,,,5,Attendance and Participation: 5% || 26 | Revision | Course Project (in class); Attendance and Participation (in class),generated
+gen_25,Lab Report 1,,Lab Assessment,,,,11,Lab Report 1: 11% || 28 | Foundations | Lab Report 1 due,generated
+gen_25,Final Examination,,Final Exam,,,,25,Final Examination - 25% || 32 | Applications | Final Examination (in class),generated
+gen_26,Project Milestone 2,,Project,2026-01-26,,3,21,"Project Milestone 2 will be posted on 17/01/2026 and is due on January 26, 2026 (21%). || 3 | Core concepts | Project Milestone 2 (in class); Practical Exam (in class)",generated
+gen_26,Practical Exam,,Practical Exam,,,3,2,There will be a practical exam worth 2% of the grade. || 3 | Core concepts | Project Milestone 2 (in class); Practical Exam (in class),generated
+gen_26,In-class Quiz 1,,Quiz,,,4,2,There will be a in-class quiz 1 worth 2% of the grade. || 4 | Modelling | In-class Quiz 1,generated
+gen_26,In-class Quiz 2,,Quiz,,,6,7,There will be a in-class quiz 2 worth 7% of the grade. || 6 | Guest lecture | In-class Quiz 2; Project Milestone 1 (in class),generated
+gen_26,Project Milestone 1,,Project,,,6,7,Project Milestone 1 (7%) assesses the material covered in class. || 6 | Guest lecture | In-class Quiz 2; Project Milestone 1 (in class),generated
+gen_26,Essay 4,,Assignment,,,7,6,The Essay 4 is worth 6% of the final grade. || 7 | Modelling | Essay 4 due; Lab Assignment 2 due,generated
+gen_26,Lab Assignment 2,,Lab Assessment,,,7,8,The Lab Assignment 2 is worth 8% of the final grade. || 7 | Modelling | Essay 4 due; Lab Assignment 2 due,generated
+gen_26,Lab Assignment 1,,Lab Assessment,,,9,6,Lab Assignment 1 (6%) assesses the material covered in class. || 9 | Core concepts | Lab Assignment 1 due,generated
+gen_26,Essay 3,,Assignment,,,13,9,The Essay 3 is worth 9% of the final grade. || 13 | Tools and techniques | Essay 3 due,generated
+gen_26,Essay 2,,Assignment,2026-04-15,,14,8,Essay 2 will be posted on Sun 5 Apr 2026 and is due on 15 April 2026 (8%). || 14 | Advanced topics | Essay 2 (in class),generated
+gen_26,Essay 1,,Assignment,,,15,3,There will be a essay 1 worth 3% of the grade. || 15 | Modelling | Essay 1 due,generated
+gen_26,Final Test,,Final Exam,,,16,21,The Final Test is worth 21% of the final grade. || 16 | Review session | Final Test (in class),generated
+gen_27,Written Assignment 2,,Assignment,,,2,8,There will be a written assignment 2 worth 8% of the grade. || Assignment due: Written Assignment 2,generated
+gen_27,Project Presentation,,Presentation,,,2,4,Project Presentation counts for 4% of the course mark. || Project Presentation,generated
+gen_27,Weekly Reflections,,Coursework,,,4,5,Weekly Reflections counts for 5% of the course mark. || Weekly Reflections due,generated
+gen_27,Project Milestone 2,,Project,2025-10-09,,7,29,Project Milestone 2 (29%) assesses the material covered in class. || Project Milestone 2 on 9 October 2025,generated
+gen_27,Mid-semester Exam,,Midterm Exam,2025-10-07,,7,12,Mid-semester Exam counts for 12% of the course mark. || Mid-semester Exam on Tue 7 Oct 2025,generated
+gen_27,Project Milestone 1,,Project,,,9,18,Project Milestone 1 counts for 18% of the course mark. || Project Milestone 1,generated
+gen_27,Written Assignment 1,,Assignment,2025-11-03,,11,12,Written Assignment 1 (12%) assesses the material covered in class. || Written Assignment 1 on 3 Nov 2025,generated
+gen_27,Final Examination,,Final Exam,,,16,12,Final Examination counts for 12% of the course mark. || Final Examination due,generated
+gen_28,In-class Quiz 2,,Quiz,,,,5,In-class Quiz 2: 5% || 4 | Advanced topics | In-class Quiz 2 due,generated
+gen_28,Worksheet 2,,Assignment,,,,4,Worksheet 2 - 4% || 6 | Tools and techniques | Worksheet 2,generated
+gen_28,Worksheet 1,,Assignment,,,,2,Worksheet 1: 2% || 8 | Foundations | Worksheet 1 due,generated
+gen_28,In-class Quiz 1,,Quiz,,,,2,In-class Quiz 1: 2% || 10 | Core concepts | In-class Quiz 1,generated
+gen_28,Project Milestone 2,,Project,,,,21,Project Milestone 2 ... 21% || 12 | Case studies | Project Milestone 2,generated
+gen_28,Research Ethics Certificate,,Other,,,,3,Research Ethics Certificate (3%) || 14 | Core concepts | Research Ethics Certificate due,generated
+gen_28,Midterm Examination,,Midterm Exam,,,,21,Midterm Examination - 21% || 18 | Case studies | Midterm Examination,generated
+gen_28,Project Milestone 1,,Project,,,,24,Project Milestone 1: 24% || 30 | Revision | Project Milestone 1 (in class),generated
+gen_28,Final Exam,,Final Exam,,,,18,Final Exam (18%),generated
+gen_29,Quiz #1,,Quiz,,,,3,Quiz #1 | 3% || 8 | Modelling | Quiz #1 (in class),generated
+gen_29,Written Assignment 2,,Assignment,,,,3,Written Assignment 2 | 3% || 10 | Review session | Written Assignment 2; Written Assignment 3 (in class),generated
+gen_29,Written Assignment 3,,Assignment,,,,3,Written Assignment 3 | 3% || 10 | Review session | Written Assignment 2; Written Assignment 3 (in class),generated
+gen_29,Quiz #4,,Quiz,,,,6,Quiz #4 | 6% || 12 | Data and evidence | Quiz #4 due; Lab Quiz 1 (in class),generated
+gen_29,Lab Quiz 1,,Lab Assessment,,,,6,Lab Quiz 1 | 6% || 12 | Data and evidence | Quiz #4 due; Lab Quiz 1 (in class),generated
+gen_29,Lab Quiz 2,,Lab Assessment,,,,2,Lab Quiz 2 | 2% || 16 | Core concepts | Lab Quiz 2,generated
+gen_29,Written Assignment 1,,Assignment,,,,6,Written Assignment 1 | 6% || 22 | Applications | Written Assignment 1 due; Discussion Board due,generated
+gen_29,Discussion Board,,Coursework,,,,3,Discussion Board | 3% || 22 | Applications | Written Assignment 1 due; Discussion Board due,generated
+gen_29,Quiz #2,,Quiz,,,,2,Quiz #2 | 2% || 26 | Design principles | Quiz #2 due; Written Assignment 4 due,generated
+gen_29,Written Assignment 4,,Assignment,,,,3,Written Assignment 4 | 3% || 26 | Design principles | Quiz #2 due; Written Assignment 4 due,generated
+gen_29,Quiz #3,,Quiz,,,,3,Quiz #3 | 3% || 28 | Project work | Quiz #3; Written Assignment 5; Lab Quiz 3 due,generated
+gen_29,Written Assignment 5,,Assignment,,,,6,Written Assignment 5 | 6% || 28 | Project work | Quiz #3; Written Assignment 5; Lab Quiz 3 due,generated
+gen_29,Lab Quiz 3,,Lab Assessment,,,,6,Lab Quiz 3 | 6% || 28 | Project work | Quiz #3; Written Assignment 5; Lab Quiz 3 due,generated
+gen_29,Project Milestone 1,,Project,,,,12,Project Milestone 1 | 12% || 30 | Case studies | Project Milestone 1 (in class); Project Milestone 2 (in class),generated
+gen_29,Project Milestone 2,,Project,,,,19,Project Milestone 2 | 19% || 30 | Case studies | Project Milestone 1 (in class); Project Milestone 2 (in class),generated
+gen_29,Final Exam,,Final Exam,,,,17,Final Exam | 17% || 32 | Data and evidence | Final Exam (in class),generated
+gen_30,Lab 1,,Lab Assessment,,,6,8,Lab 1 counts for 8% of the course mark. || 6 | Core concepts | Lab 1 due,generated
+gen_30,Project Progress Report,,Project,,,7,23,There will be a project progress report worth 23% of the grade. || 7 | Problem solving | Project Progress Report due,generated
+gen_30,Assignment 1,,Assignment,,,8,11,The Assignment 1 is worth 11% of the final grade. || 8 | Advanced topics | Assignment 1 due,generated
+gen_30,Exam,,Midterm Exam,,,10,18,Exam (18%) assesses the material covered in class. || 10 | Introduction | Exam,generated
+gen_30,Assignment 2,,Assignment,2026-03-26,,11,3,"Assignment 2 is released on 13/03/2026 and must be submitted by Thursday, March 26, 2026; it is worth 3%. || 11 | Data and evidence | Assignment 2 (in class)",generated
+gen_30,Assignment 3,,Assignment,,,15,11,Assignment 3 counts for 11% of the course mark. || 15 | Problem solving | Assignment 3; Lab 2,generated
+gen_30,Lab 2,,Lab Assessment,,,15,8,Lab 2 (8%) assesses the material covered in class. || 15 | Problem solving | Assignment 3; Lab 2,generated
+gen_30,Comprehensive Final Exam,,Final Exam,2026-05-07,,17,18,"Comprehensive Final Exam will be posted on 25 April 2026 and is due on May 7, 2026 (18%).",generated
+gen_31,Quiz 2,,Quiz,,,2,6,Quiz 2 | 6% || 2 | Applications | Quiz 2,generated
+gen_31,Quiz 1,,Quiz,,,3,11,Quiz 1 | 11% || 3 | Introduction | Quiz 1 due,generated
+gen_31,Exam,,Midterm Exam,,,6,28,Exam | 28% || 6 | Case studies | Exam due; Practical Examination due,generated
+gen_31,Practical Examination,,Practical Exam,,,6,13,Practical Examination | 13% || 6 | Case studies | Exam due; Practical Examination due,generated
+gen_31,Written Assignment 1,,Assignment,,,8,12,Written Assignment 1 | 12% || 8 | Revision | Written Assignment 1 due; Written Assignment 2,generated
+gen_31,Written Assignment 2,,Assignment,,,8,9,Written Assignment 2 | 9% || 8 | Revision | Written Assignment 1 due; Written Assignment 2,generated
+gen_31,Written Assignment 4,,Assignment,,,9,3,Written Assignment 4 | 3% || 9 | Foundations | Written Assignment 4 due,generated
+gen_31,Written Assignment 3,,Assignment,,,10,9,Written Assignment 3 | 9% || 10 | Data and evidence | Written Assignment 3 due,generated
+gen_31,Final Exam,,Final Exam,,,16,9,Final Exam | 9% || 16 | Review session | Final Exam (in class),generated
+gen_32,Reading Response 3,,Assignment,,,,5,Reading Response 3 (5%),generated
+gen_32,Quiz #2,,Quiz,,,,5,Quiz #2 - 5%,generated
+gen_32,Reading Response 1,,Assignment,,,,6,Reading Response 1: 6%,generated
+gen_32,Project Milestone 2,,Project,,,,16,Project Milestone 2 (16%),generated
+gen_32,Quiz #1,,Quiz,,,,2,Quiz #1 ... 2%,generated
+gen_32,Quiz #3,,Quiz,,,,4,Quiz #3 - 4%,generated
+gen_32,Hour Exam 2,,Midterm Exam,,,,16,Hour Exam 2 ... 16%,generated
+gen_32,Hour Exam 1,,Midterm Exam,,,,18,Hour Exam 1 ... 18%,generated
+gen_32,Reading Response 2,,Assignment,,,,3,Reading Response 2: 3%,generated
+gen_32,Project Milestone 1,,Project,,,,18,Project Milestone 1 - 18%,generated
+gen_32,Reading Response 4,,Assignment,,,,2,Reading Response 4 (2%),generated
+gen_32,Final Test,,Final Exam,,,,5,Final Test (5%),generated
+gen_33,Project Milestone,,Project,,,2,10,Project Milestone ... 10% || 2 | Problem solving | Project Milestone (in class),generated
+gen_33,Quiz 3,,Quiz,,,3,8,Quiz 3 (8%) || 3 | Project work | Quiz 3; Homework 3,generated
+gen_33,Homework 3,,Assignment,,,3,6,Homework 3 (6%) || 3 | Project work | Quiz 3; Homework 3,generated
+gen_33,Quiz 2,,Quiz,,,5,4,Quiz 2 - 4% || 5 | Problem solving | Quiz 2 (in class); Quiz 4 due,generated
+gen_33,Quiz 4,,Quiz,,,5,2,Quiz 4 ... 2% || 5 | Problem solving | Quiz 2 (in class); Quiz 4 due,generated
+gen_33,Quiz 1,,Quiz,,,6,7,Quiz 1 (7%) || 6 | Design principles | Quiz 1 (in class),generated
+gen_33,Group Presentation,,Presentation,,,9,8,Group Presentation ... 8% || 9 | Data and evidence | Group Presentation due,generated
+gen_33,Laboratory Report 2,,Lab Assessment,,,10,8,Laboratory Report 2 ... 8% || 10 | Problem solving | Laboratory Report 2 (in class); Discussion Board due; Professional Portfolio due,generated
+gen_33,Discussion Board,,Coursework,,,10,6,Discussion Board (6%) || 10 | Problem solving | Laboratory Report 2 (in class); Discussion Board due; Professional Portfolio due,generated
+gen_33,Professional Portfolio,,Other,,,10,1,Professional Portfolio - 1% || 10 | Problem solving | Laboratory Report 2 (in class); Discussion Board due; Professional Portfolio due,generated
+gen_33,Laboratory Report 1,,Lab Assessment,,,12,8,Laboratory Report 1 - 8% || 12 | Core concepts | Laboratory Report 1 due,generated
+gen_33,Homework 2,,Assignment,,,13,3,Homework 2 (3%) || 13 | Problem solving | Homework 2 due,generated
+gen_33,Homework 1,,Assignment,,,15,2,Homework 1 ... 2% || 15 | Design principles | Homework 1,generated
+gen_33,Final Exam,,Final Exam,,,,27,Final Exam ... 27%,generated
+gen_34,Pop Quiz 3,,Quiz,,,,5,Pop Quiz 3 counts for 5% of the course mark. || 4 | Review session | Pop Quiz 3 due; HW 2 due; HW 4 due,generated
+gen_34,HW 2,,Assignment,2026-08-31,,2,12,HW 2 will be posted on 2026-08-23 and is due on Mon 31 Aug 2026 (12%). || 4 | Review session | Pop Quiz 3 due; HW 2 due; HW 4 due,generated
+gen_34,HW 4,,Assignment,2026-09-03,,2,3,"HW 4 will be posted on 24 Aug 2026 and is due on September 3, 2026 (3%). || 4 | Review session | Pop Quiz 3 due; HW 2 due; HW 4 due",generated
+gen_34,Attendance and Participation,,Coursework,,,,7,Attendance and Participation (7%) assesses the material covered in class. || 6 | Tools and techniques | Attendance and Participation due,generated
+gen_34,Pop Quiz 1,,Quiz,2026-09-14,,4,12,"Pop Quiz 1 is released on 3/09/2026 and must be submitted by September 14, 2026; it is worth 12%. || 8 | Problem solving | Pop Quiz 1 due; Lab Quiz 3 due",generated
+gen_34,Lab Quiz 3,,Lab Assessment,2026-09-17,,4,10,Lab Quiz 3 is released on Sat 5 Sep 2026 and must be submitted by Thu 17 Sep 2026; it is worth 10%. || 8 | Problem solving | Pop Quiz 1 due; Lab Quiz 3 due,generated
+gen_34,HW 3,,Assignment,,,,10,There will be a hw 3 worth 10% of the grade. || 14 | Foundations | HW 3 (in class),generated
+gen_34,HW 1,,Assignment,,,,5,The HW 1 is worth 5% of the final grade. || 18 | Guest lecture | HW 1 due,generated
+gen_34,Lab Quiz 2,,Lab Assessment,,,,7,Lab Quiz 2 counts for 7% of the course mark. || 20 | Applications | Lab Quiz 2 due,generated
+gen_34,Pop Quiz 2,,Quiz,,,,3,Pop Quiz 2 counts for 3% of the course mark. || 22 | Advanced topics | Pop Quiz 2 due,generated
+gen_34,Lab Quiz 1,,Lab Assessment,,,,8,The Lab Quiz 1 is worth 8% of the final grade. || 28 | Case studies | Lab Quiz 1,generated
+gen_34,HW 5,,Assignment,,,,8,The HW 5 is worth 8% of the final grade. || 30 | Data and evidence | HW 5 due,generated
+gen_34,Comprehensive Final Exam,,Final Exam,,,,10,There will be a comprehensive final exam worth 10% of the grade.,generated
+gen_35,Pop Quiz 2,,Quiz,,,3,5,Pop Quiz 2 ... 5% || Assignment due: Pop Quiz 2,generated
+gen_35,Worksheet 2,,Assignment,,,5,10,Worksheet 2 - 10% || Worksheet 2 due,generated
+gen_35,Final Project,,Project,,,9,25,Final Project ... 25% || Final Project due,generated
+gen_35,Mid-term Test,,Midterm Exam,,,10,20,Mid-term Test (20%) || Assignment due: Mid-term Test,generated
+gen_35,Worksheet 1,,Assignment,,,11,12,Worksheet 1 (12%) || Worksheet 1,generated
+gen_35,Research Ethics Certificate,,Other,,,11,5,Research Ethics Certificate (5%) || Assignment due: Research Ethics Certificate,generated
+gen_35,Pop Quiz 1,,Quiz,,,12,3,Pop Quiz 1 ... 3% || Assignment due: Pop Quiz 1,generated
+gen_35,Final Exam,,Final Exam,,,16,20,Final Exam ... 20% || Final Exam due,generated
+gen_36,Seminar Presentation,,Presentation,,,4,3,Seminar Presentation | 3% || Assignment due: Seminar Presentation,generated
+gen_36,Laboratory Report 1,,Lab Assessment,,,5,8,Laboratory Report 1 | 8% || Laboratory Report 1 due,generated
+gen_36,Laboratory Report 3,,Lab Assessment,,,5,10,Laboratory Report 3 | 10% || Laboratory Report 3 due,generated
+gen_36,Midterm Exam,,Midterm Exam,,,6,19,Midterm Exam | 19% || Assignment due: Midterm Exam,generated
+gen_36,Written Assignment 1,,Assignment,,,7,6,Written Assignment 1 | 6% || Written Assignment 1 due,generated
+gen_36,Pop Quiz 2,,Quiz,,,8,8,Pop Quiz 2 | 8% || Assignment due: Pop Quiz 2,generated
+gen_36,Written Assignment 2,,Assignment,2026-10-21,,9,9,Written Assignment 2 | 9% || Written Assignment 2 on Wed 21 Oct 2026,generated
+gen_36,Pop Quiz 1,,Quiz,,,10,8,Pop Quiz 1 | 8% || Assignment due: Pop Quiz 1,generated
+gen_36,Pop Quiz 3,,Quiz,,,10,4,Pop Quiz 3 | 4% || Assignment due: Pop Quiz 3,generated
+gen_36,Laboratory Report 2,,Lab Assessment,,,10,9,Laboratory Report 2 | 9% || Laboratory Report 2,generated
+gen_36,Comprehensive Final Exam,,Final Exam,,,,16,Comprehensive Final Exam | 16%,generated
+gen_37,Short Quiz 4,,Quiz,,,3,3,Short Quiz 4: 3% || Short Quiz 4,generated
+gen_37,Programming Assignment 2,,Assignment,2025-02-18,,6,7,Programming Assignment 2 - 7% || Programming Assignment 2 on Tue 18 Feb 2025,generated
+gen_37,Professional Portfolio,,Other,,,6,4,Professional Portfolio (4%) || Professional Portfolio due,generated
+gen_37,Lab Report 3,,Lab Assessment,,,7,6,Lab Report 3 ... 6% || Lab Report 3,generated
+gen_37,Short Quiz 3,,Quiz,,,8,4,Short Quiz 3: 4% || Assignment due: Short Quiz 3,generated
+gen_37,Programming Assignment 1,,Assignment,,,8,2,Programming Assignment 1 - 2% || Programming Assignment 1 due,generated
+gen_37,Exam 2,,Midterm Exam,,,8,6,Exam 2 (6%) || Assignment due: Exam 2,generated
+gen_37,Lab Report 2,,Lab Assessment,,,9,2,Lab Report 2: 2% || Lab Report 2 due,generated
+gen_37,Exam 1,,Midterm Exam,2025-03-18,,10,23,Exam 1: 23% || Exam 1 on 2025-03-18,generated
+gen_37,Lab Report 1,,Lab Assessment,2025-03-20,,10,6,"Lab Report 1 - 6% || Lab Report 1 on Thursday, March 20, 2025",generated
+gen_37,Group Presentation,,Presentation,,,10,2,Group Presentation (2%) || Assignment due: Group Presentation,generated
+gen_37,Short Quiz 1,,Quiz,,,12,6,Short Quiz 1 (6%) || Short Quiz 1 due,generated
+gen_37,Short Quiz 2,,Quiz,,,13,5,Short Quiz 2: 5% || Short Quiz 2,generated
+gen_37,Programming Assignment 3,,Assignment,,,15,7,Programming Assignment 3: 7% || Programming Assignment 3,generated
+gen_37,Final Examination,,Final Exam,,,16,17,Final Examination ... 17% || Assignment due: Final Examination,generated
+gen_38,Essay 2,,Assignment,,,4,3,Essay 2 | 3% || Essay 2,generated
+gen_38,Essay 4,,Assignment,,,5,2,Essay 4 | 2% || Assignment due: Essay 4,generated
+gen_38,Online Quiz 1,,Quiz,2025-10-05,,7,7,Online Quiz 1 | 7% || Online Quiz 1 on Sun 5 Oct 2025,generated
+gen_38,Online Quiz 4,,Quiz,,,7,9,Online Quiz 4 | 9% || Online Quiz 4 due,generated
+gen_38,Exam 1,,Midterm Exam,2025-10-06,,7,23,Exam 1 | 23% || Exam 1 on 6 October 2025,generated
+gen_38,Exam 2,,Midterm Exam,2025-10-09,,7,23,"Exam 2 | 23% || Exam 2 on Oct 9, 2025",generated
+gen_38,Seminar Presentation,,Presentation,2025-10-06,,7,10,Seminar Presentation | 10% || Seminar Presentation on 2025-10-06,generated
+gen_38,Online Quiz 3,,Quiz,,,9,8,Online Quiz 3 | 8% || Online Quiz 3 due,generated
+gen_38,Essay 3,,Assignment,2025-10-20,,9,4,"Essay 3 | 4% || Essay 3 on Oct 20, 2025",generated
+gen_38,Online Quiz 2,,Quiz,,,10,2,Online Quiz 2 | 2% || Online Quiz 2,generated
+gen_38,Essay 1,,Assignment,,,11,4,Essay 1 | 4% || Essay 1,generated
+gen_38,Essay 5,,Assignment,,,15,5,Essay 5 | 5% || Essay 5,generated
+gen_39,Online Quiz 2,,Quiz,2026-09-29,,6,4,"Online Quiz 2 will be posted on 2026-09-20 and is due on Tuesday, September 29, 2026 (4%). || Assignment due: Online Quiz 2",generated
+gen_39,Worksheet 1,,Assignment,,,7,3,The Worksheet 1 is worth 3% of the final grade. || Assignment due: Worksheet 1,generated
+gen_39,Worksheet 3,,Assignment,,,7,11,Worksheet 3 counts for 11% of the course mark. || Worksheet 3 due,generated
+gen_39,Poster Presentation,,Presentation,2026-10-06,,7,9,"Poster Presentation will be posted on 25/09/2026 and is due on Tuesday, October 6, 2026 (9%). || Poster Presentation",generated
+gen_39,Worksheet 4,,Assignment,,,8,5,Worksheet 4 (5%) assesses the material covered in class. || Worksheet 4,generated
+gen_39,Online Quiz 1,,Quiz,,,9,9,Online Quiz 1 counts for 9% of the course mark. || Assignment due: Online Quiz 1,generated
+gen_39,Worksheet 2,,Assignment,2026-10-27,,10,4,Worksheet 2 will be posted on 18 Oct 2026 and is due on 27/10/2026 (4%). || Worksheet 2 on 27/10/2026,generated
+gen_39,Hour Exam,,Midterm Exam,,,10,20,Hour Exam counts for 20% of the course mark. || Hour Exam,generated
+gen_39,Class Participation,,Coursework,,,12,3,The Class Participation is worth 3% of the final grade. || Class Participation due,generated
+gen_39,Final Exam,,Final Exam,,,16,32,The Final Exam is worth 32% of the final grade. || Assignment due: Final Exam,generated
+gen_40,Quiz 3,,Quiz,,,2,6,Quiz 3 | 6% || 2 | Foundations | Quiz 3; Quiz 4 due; Essay 1 due; Laboratory Report 3 (in class),generated
+gen_40,Quiz 4,,Quiz,,,2,3,Quiz 4 | 3% || 2 | Foundations | Quiz 3; Quiz 4 due; Essay 1 due; Laboratory Report 3 (in class),generated
+gen_40,Essay 1,,Assignment,,,2,4,Essay 1 | 4% || 2 | Foundations | Quiz 3; Quiz 4 due; Essay 1 due; Laboratory Report 3 (in class),generated
+gen_40,Laboratory Report 3,,Lab Assessment,,,2,3,Laboratory Report 3 | 3% || 2 | Foundations | Quiz 3; Quiz 4 due; Essay 1 due; Laboratory Report 3 (in class),generated
+gen_40,Essay 2,,Assignment,,,3,2,Essay 2 | 2% || 3 | Project work | Essay 2 (in class),generated
+gen_40,Project Milestone 2,,Project,,,4,9,Project Milestone 2 | 9% || 4 | Core concepts | Project Milestone 2 due,generated
+gen_40,Quiz 2,,Quiz,,,5,5,Quiz 2 | 5% || 5 | Data and evidence | Quiz 2 due; Project Milestone 1 (in class),generated
+gen_40,Project Milestone 1,,Project,,,5,7,Project Milestone 1 | 7% || 5 | Data and evidence | Quiz 2 due; Project Milestone 1 (in class),generated
+gen_40,Essay 3,,Assignment,,,6,6,Essay 3 | 6% || 6 | Modelling | Essay 3 (in class),generated
+gen_40,Hour Exam 1,,Midterm Exam,,,7,5,Hour Exam 1 | 5% || 7 | Case studies | Hour Exam 1 (in class); Laboratory Report 1 due,generated
+gen_40,Laboratory Report 1,,Lab Assessment,,,7,5,Laboratory Report 1 | 5% || 7 | Case studies | Hour Exam 1 (in class); Laboratory Report 1 due,generated
+gen_40,Hour Exam 2,,Midterm Exam,,,8,16,Hour Exam 2 | 16% || 8 | Revision | Hour Exam 2,generated
+gen_40,Quiz 1,,Quiz,,,11,5,Quiz 1 | 5% || 11 | Core concepts | Quiz 1 (in class),generated
+gen_40,Essay 4,,Assignment,,,13,2,Essay 4 | 2% || 13 | Introduction | Essay 4 due; Essay 5 due,generated
+gen_40,Essay 5,,Assignment,,,13,2,Essay 5 | 2% || 13 | Introduction | Essay 4 due; Essay 5 due,generated
+gen_40,Final Presentation,,Presentation,,,14,5,Final Presentation | 5% || 14 | Data and evidence | Final Presentation,generated
+gen_40,Laboratory Report 2,,Lab Assessment,,,15,4,Laboratory Report 2 | 4% || 15 | Review session | Laboratory Report 2 due,generated
+gen_40,Comprehensive Final Exam,,Final Exam,,,,11,Comprehensive Final Exam | 11%,generated
+gen_41,In-class Quiz 3,,Quiz,,,,3,In-class Quiz 3 - 3% || 31 Aug | Data and evidence | In-class Quiz 3 (in class),generated
+gen_41,Project Presentation,,Presentation,,,,9,"Project Presentation: 9% || Sun, Sep 14 | Applications | Project Presentation due",generated
+gen_41,Capstone Project Report,,Project,,,,27,Capstone Project Report (27%) || September 21 | Data and evidence | Capstone Project Report (in class); Laboratory Report 1 due,generated
+gen_41,Laboratory Report 1,,Lab Assessment,,,,5,Laboratory Report 1 - 5% || September 21 | Data and evidence | Capstone Project Report (in class); Laboratory Report 1 due,generated
+gen_41,Attendance and Participation,,Coursework,,,,7,"Attendance and Participation: 7% || Sun, Sep 28 | Case studies | Attendance and Participation due",generated
+gen_41,In-class Quiz 1,,Quiz,,,,2,"In-class Quiz 1: 2% || Sun, Oct 26 | Core concepts | In-class Quiz 1 due",generated
+gen_41,Laboratory Report 2,,Lab Assessment,,,,6,Laboratory Report 2 (6%) || 9 November | Guest lecture | Laboratory Report 2 due,generated
+gen_41,In-class Quiz 2,,Quiz,,,,7,In-class Quiz 2 (7%) || 16 Nov | Data and evidence | In-class Quiz 2 due,generated
+gen_41,Problem Set 2,,Assignment,,,,5,Problem Set 2 ... 5% || Nov 23 | Core concepts | Problem Set 2 due; Laboratory Report 3 (in class),generated
+gen_41,Laboratory Report 3,,Lab Assessment,,,,2,Laboratory Report 3: 2% || Nov 23 | Core concepts | Problem Set 2 due; Laboratory Report 3 (in class),generated
+gen_41,Problem Set 1,,Assignment,,,,6,Problem Set 1 ... 6% || Nov 30 | Problem solving | Problem Set 1 due; Practical Examination (in class),generated
+gen_41,Practical Examination,,Practical Exam,,,,7,Practical Examination - 7% || Nov 30 | Problem solving | Problem Set 1 due; Practical Examination (in class),generated
+gen_41,Comprehensive Final Exam,,Final Exam,,,,14,Comprehensive Final Exam: 14% || 7 December | Project work | Comprehensive Final Exam (in class),generated
+gen_42,Laboratory Report 2,,Lab Assessment,,,,3,Laboratory Report 2 | 3% || Jan 19 | Guest lecture | Laboratory Report 2 (in class),generated
+gen_42,Midterm Examination,,Midterm Exam,,,,19,"Midterm Examination | 19% || Sun, Mar 9 | Introduction | Midterm Examination due",generated
+gen_42,Case Study 1,,Assignment,,,,6,Case Study 1 | 6% || Mar 23 | Advanced topics | Case Study 1; Case Study 2 due,generated
+gen_42,Case Study 2,,Assignment,,,,9,Case Study 2 | 9% || Mar 23 | Advanced topics | Case Study 1; Case Study 2 due,generated
+gen_42,Laboratory Report 1,,Lab Assessment,,,,6,Laboratory Report 1 | 6% || Mar 30 | Tools and techniques | Laboratory Report 1 due,generated
+gen_42,Case Study 3,,Assignment,,,,5,"Case Study 3 | 5% || Sun, Apr 6 | Advanced topics | Case Study 3; Capstone Project Report",generated
+gen_42,Capstone Project Report,,Project,,,,14,"Capstone Project Report | 14% || Sun, Apr 6 | Advanced topics | Case Study 3; Capstone Project Report",generated
+gen_42,Final Examination,,Final Exam,,,,38,Final Examination | 38% || April 27 | Guest lecture | Final Examination due,generated
+gen_43,Midterm,,Midterm Exam,,,,43,Midterm | 43% || 14 | Tools and techniques | Midterm due,generated
+gen_43,Presentation,,Presentation,,,,25,Presentation | 25% || 18 | Revision | Presentation due,generated
+gen_43,Final Test,,Final Exam,,,,32,Final Test | 32%,generated
+gen_44,Laboratory Report 2,,Lab Assessment,,,,2,Laboratory Report 2 | 2% || 4 | Modelling | Laboratory Report 2 due,generated
+gen_44,Pop Quiz 2,,Quiz,,,,7,Pop Quiz 2 | 7% || 8 | Case studies | Pop Quiz 2 due; Laboratory Report 1 due,generated
+gen_44,Laboratory Report 1,,Lab Assessment,,,,4,Laboratory Report 1 | 4% || 8 | Case studies | Pop Quiz 2 due; Laboratory Report 1 due,generated
+gen_44,Project Milestone,,Project,,,,23,Project Milestone | 23% || 12 | Project work | Project Milestone (in class),generated
+gen_44,Problem Set 4,,Assignment,,,,3,Problem Set 4 | 3% || 16 | Problem solving | Problem Set 4; Hour Exam,generated
+gen_44,Hour Exam,,Midterm Exam,,,,20,Hour Exam | 20% || 16 | Problem solving | Problem Set 4; Hour Exam,generated
+gen_44,Pop Quiz 1,,Quiz,,,,8,Pop Quiz 1 | 8% || 20 | Modelling | Pop Quiz 1 due,generated
+gen_44,Final Presentation,,Presentation,,,,6,Final Presentation | 6% || 22 | Data and evidence | Final Presentation (in class),generated
+gen_44,Problem Set 2,,Assignment,,,,5,Problem Set 2 | 5% || 26 | Case studies | Problem Set 2 due,generated
+gen_44,Problem Set 3,,Assignment,,,,9,Problem Set 3 | 9% || 28 | Advanced topics | Problem Set 3 due,generated
+gen_44,Problem Set 1,,Assignment,,,,3,Problem Set 1 | 3% || 30 | Guest lecture | Problem Set 1 due,generated
+gen_44,Final Examination,,Final Exam,,,,10,Final Examination | 10% || 32 | Data and evidence | Final Examination (in class),generated
+gen_45,Quiz 3,,Quiz,,,3,2,Quiz 3 | 2% || Quiz 3 due,generated
+gen_45,Worksheet 3,,Assignment,,,3,7,Worksheet 3 | 7% || Worksheet 3 due,generated
+gen_45,Midterm Examination,,Midterm Exam,,,7,18,Midterm Examination | 18% || Midterm Examination due,generated
+gen_45,Reading Log,,Other,,,7,4,Reading Log | 4% || Assignment due: Reading Log,generated
+gen_45,Worksheet 2,,Assignment,2025-11-11,,12,6,"Worksheet 2 | 6% || Worksheet 2 on Nov 11, 2025",generated
+gen_45,Quiz 1,,Quiz,,,13,5,Quiz 1 | 5% || Quiz 1 due,generated
+gen_45,Quiz 2,,Quiz,,,13,6,Quiz 2 | 6% || Quiz 2,generated
+gen_45,Worksheet 1,,Assignment,,,13,4,Worksheet 1 | 4% || Worksheet 1 due,generated
+gen_45,Project Milestone 1,,Project,,,13,25,Project Milestone 1 | 25% || Assignment due: Project Milestone 1,generated
+gen_45,Project Milestone 2,,Project,,,13,11,Project Milestone 2 | 11% || Project Milestone 2,generated
+gen_45,Online Activities,,Coursework,,,14,5,Online Activities | 5% || Online Activities due,generated
+gen_45,Final Examination,,Final Exam,,,,7,Final Examination | 7%,generated

@@ -1,0 +1,20 @@
+[theme]
+base = "light"
+primaryColor = "#4F46E5"
+backgroundColor = "#F5F6FB"
+secondaryBackgroundColor = "#EEF0F7"
+textColor = "#0F172A"
+font = "sans serif"
+
+[server]
+# Matches upload.max_file_size_mb in config/config.yaml
+maxUploadSize = 10
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showErrorLinks = false
+showSidebarNavigation = true

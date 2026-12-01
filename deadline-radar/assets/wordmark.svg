@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 48" width="230" height="48">
+  <g transform="translate(0,2) scale(0.6875)">
+  <rect width="64" height="64" rx="16" fill="#4F46E5"/>
+  <circle cx="32" cy="32" r="19" fill="none" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="2.5"/>
+  <circle cx="32" cy="32" r="11" fill="none" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="2.5"/>
+  <path d="M32 32 L46 18 A19 19 0 0 1 51 32 Z" fill="#FFFFFF" fill-opacity=".28"/>
+  <path d="M32 32 L46 18" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="3.2" fill="#FFFFFF"/>
+  <circle cx="42.5" cy="25" r="3.2" fill="#FFD36B"/>
+  <circle cx="22" cy="40" r="2.4" fill="#FFFFFF" fill-opacity=".85"/>
+</g>
+  <text x="56" y="24" font-family="Inter, Segoe UI, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Deadline Radar</text>
+  <text x="56" y="41" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#AEB5D6">Every outline, one calendar</text>
+</svg>
