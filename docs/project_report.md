@@ -11,7 +11,7 @@ Category: Document Processing / AI for Education
 | Member A - Dataset and Evaluation | Jana Ali Al Ramadhan | 2250004933 |
 | Member B - Processing Pipeline |  Raseel Abdullah Aljabr | 2240005469 |
 | Member C - AI Extraction | Fatimah Aldarwish | 2250005047 |
-| Member D - Calendar and Visuals | [Name] | [ID] |
+| Member D - Calendar and Visuals | Linah Mousa Nashir | 2230007226 |
 | Member E - App and Engineering | Aseel Ehab Rasim Alashqar | 2250009331 |
 
 Repository: [[GitHub link](https://github.com/aseel-uni-acc/ARTI303-Project)]. 
@@ -259,7 +259,7 @@ universities, a comparison with a pretrained language model, and reminders befor
 | Jana Ali Al Ramadhan - Dataset and Evaluation | [Collected the 40 outlines, labelled 23, ran the evaluation, wrote sections 7 and 11] |
 |  Raseel Abdullah Aljabr - Processing Pipeline | [Load, validate and clean stages, sections 9] |
 | Fatimah Aldarwish - AI Extraction | [Classifiers, extraction rules, baseline comparison, section 10] |
-| D - Calendar and Visuals | [Week-to-date conversion, calendar, heatmaps, charts, exports] |
+| Linah Mousa Nashir - Calendar and Visuals | [Week-to-date conversion, calendar, heatmaps, charts, exports] |
 | Aseel Ehab Rasim Alashqar - App and Engineering | [Streamlit app, configuration, logging, tests, README, live demo] |
 
 Timeline followed: data collection and labelling (Nov 11-17), core build (Nov 18-24),
