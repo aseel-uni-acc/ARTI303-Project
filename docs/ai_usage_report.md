@@ -30,7 +30,7 @@ ARTI303 Final Project. This report lists the use of generative AI tools in the p
 | 6 | 2026-12-05 | Fatimah | Claude | Pasted a failing pytest result; asked for README fixes | Fix a Windows line-ending problem (`.gitattributes`) and the README |
 | 7 | 2026-12-05 | Fatimah | Claude | Asked for a draft presentation | Draft slides and speaker notes |
 | 8 |  5/12/2026 | Jana | ChatGPT |  Asked for an explanation of the dataset, ground truth annotations, and model evaluation resultS |  Understand the dataset preparation and interpret the model's performance |
-| 9 | [date] | Raseel | [tool] | [TO COMPLETE] | [purpose] |
+| 9 | 5-12-2026 | Raseel |  ChatGPT |Asked ChatGPT to generate and explain code for the data processing pipeline | Generate code and understand the processing pipeline implementation |
 | 10 | 5-12-2026 | Linah | CHATGPT |Asked ChatGPT to generate code for the project and explain the code and its functionality |Generate code and understand its implementation |
 | 11 | 5/12/2026 | Aseel | Claude AI | Asked to check the code for any errors | Debugging and final checking |
 
@@ -62,13 +62,13 @@ ARTI303 Final Project. This report lists the use of generative AI tools in the p
 
 ## 6. Independent work statement
 
-* **Jana Ali Al Ramadhan (Dataset and Evaluation):** [what you did yourself, and any AI use.]
-* **Raseel Abdullah Aljabr (Processing Pipeline):** [what you did yourself, and any AI use.]
+* **Jana Ali Al Ramadhan (Dataset and Evaluation):** I worked on dataset preparation and model evaluation. I used ChatGPT to understand the dataset, ground truth annotations, and model evaluation results.
+* **Raseel Abdullah Aljabr (Processing Pipeline):** I worked on the processing pipeline, focusing on organizing the data processing steps and ensuring the pipeline works correctly.
 * **Fatimah Aldarwish (AI Extraction):** the code for the AI part was generated with Claude. I
   reviewed it, ran the unit tests (`tests/test_ai_extractor.py` and the full suite, 74 passing on
   Windows), and checked the evaluation results of the trained model against the keyword baseline
   (`reports/evaluation_report.md`).
-* **Linah Mousa Nashir (Calendar and Visuals):** [what you did yourself, and any AI use.]
+* **Linah Mousa Nashir (Calendar and Visuals):** I worked on developing the calendar and visual components of the project. I used ChatGPT to generate code and explain its functionality to help me understand the implementation.
 * **Aseel Ehab Rasim Alashqar (App and Engineering):** [the code for combining the libraries, linking the data, dividing the work, creating the reports and evaluation the work was a combination of my own and the help of claudeAI]
 
 ## 7. Declaration
