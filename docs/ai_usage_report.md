@@ -1,18 +1,18 @@
 # Deadline Radar - AI Usage Report
 
 ARTI303 Final Project. This report lists the use of generative AI tools in the project.
-(write "no AI tools used" if that is the case).
 
 ## 1. Summary
 
 * **Were generative AI tools used?** Yes.
 * **Tools and versions:**
-  * Claude (Anthropic, claude.ai, November-December 2026), used by Fatimah Aldarwish.
-  * Gemini (Hydrogen Agent, Google Pro Plan , November-December 2026), used by Aseel Alashqar.
-  * [TO COMPLETE by each member: any other tool, with version and dates.]
-* **Where AI was used:** choosing the project idea and planning the work; generating code for the
-  AI extraction part; fixing the README and a failing test; drafting the presentation slides.
- 
+  * Claude (Anthropic, claude.ai, November-December 2026), used by Fatimah Aldarwish and Aseel Alashqar.
+  * Gemini (Google, Pro plan, November-December 2026), used by Aseel Alashqar.
+  * ChatGPT (OpenAI, November-December 2026), used by Jana Ali Al Ramadhan, Raseel Abdullah Aljabr and Linah Mousa Nashir.
+* **Where AI was used:** choosing the project idea and planning the work; generating and
+  explaining code for the AI extraction, processing pipeline and calendar parts; explaining the
+  dataset and evaluation results; combining the modules, debugging and final checks; fixing the
+  README and a failing test; drafting the presentation slides.
 * **What AI did not do:** the trained models, the evaluation numbers and the screenshots come from
   running the project's own code (`scripts/train_model.py`, `scripts/evaluate.py`). No AI tool is
   used inside the application: Deadline Radar runs locally with scikit-learn models and needs no
@@ -29,10 +29,10 @@ ARTI303 Final Project. This report lists the use of generative AI tools in the p
 | 5 | 2026-11-13 to 11-29 | Fatimah | Claude | Asked Claude to write the training script (`scripts/train_model.py`) | Generate code for training |
 | 6 | 2026-12-05 | Fatimah | Claude | Pasted a failing pytest result; asked for README fixes | Fix a Windows line-ending problem (`.gitattributes`) and the README |
 | 7 | 2026-12-05 | Fatimah | Claude | Asked for a draft presentation | Draft slides and speaker notes |
-| 8 |  5/12/2026 | Jana | ChatGPT |  Asked for an explanation of the dataset, ground truth annotations, and model evaluation resultS |  Understand the dataset preparation and interpret the model's performance |
-| 9 | 5-12-2026 | Raseel |  ChatGPT |Asked ChatGPT to generate and explain code for the data processing pipeline | Generate code and understand the processing pipeline implementation |
-| 10 | 5-12-2026 | Linah | CHATGPT |Asked ChatGPT to generate code for the project and explain the code and its functionality |Generate code and understand its implementation |
-| 11 | 5/12/2026 | Aseel | Claude AI | Asked to check the code for any errors | Debugging and final checking |
+| 8 | 2026-12-05 | Jana | ChatGPT | Asked for an explanation of the dataset, ground truth annotations, and model evaluation results | Understand the dataset preparation and interpret the model's performance |
+| 9 | 2026-12-05 | Raseel | ChatGPT | Asked ChatGPT to generate and explain code for the data processing pipeline | Generate code and understand the processing pipeline implementation |
+| 10 | 2026-12-05 | Linah | ChatGPT | Asked ChatGPT to generate code for the project and explain the code and its functionality | Generate code and understand its implementation |
+| 11 | 2026-12-05 | Aseel | Claude, Gemini | Asked to check the code for any errors | Debugging and final checking |
 
 ## 3. Suggestions received and decisions
 
@@ -52,7 +52,6 @@ ARTI303 Final Project. This report lists the use of generative AI tools in the p
 | 2 | Numbers on the slides | Compared with `reports/metrics.json` and `reports/evaluation_report.md` | Match |
 | 3 | Whole project | `python -m pytest` on Windows 11, Python 3.14 | 74 passed |
 
-
 ## 5. Corrections made
 
 | # | Problem found | Correction |
@@ -69,7 +68,9 @@ ARTI303 Final Project. This report lists the use of generative AI tools in the p
   Windows), and checked the evaluation results of the trained model against the keyword baseline
   (`reports/evaluation_report.md`).
 * **Linah Mousa Nashir (Calendar and Visuals):** I worked on developing the calendar and visual components of the project. I used ChatGPT to generate code and explain its functionality to help me understand the implementation.
-* **Aseel Ehab Rasim Alashqar (App and Engineering):** [the code for combining the libraries, linking the data, dividing the work, creating the reports and evaluation the work was a combination of my own and the help of claudeAI]
+* **Aseel Ehab Rasim Alashqar (App and Engineering):** the code for combining the libraries,
+  linking the data, dividing the work, creating the reports and evaluating the work was a
+  combination of my own work and help from Claude and Gemini.
 
 ## 7. Declaration
 
