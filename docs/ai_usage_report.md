@@ -1,67 +1,81 @@
 # Deadline Radar - AI Usage Report
 
-ARTI303 Final Project. The course guidelines require this report from every group, also when no
-AI tools were used (in that case, state it in section 1). Each member logs their own use as
-they go. Replace every [bracketed] field.
+ARTI303 Final Project. This report lists the use of generative AI tools in the project.
+Rows marked **[TO COMPLETE]** must be filled in by that member before submission
+(write "no AI tools used" if that is the case).
 
 ## 1. Summary
 
-* Were generative AI tools used? Yes
-* Tools and versions: ChatGPT (GPT-4o / o1, accessed Nov 2026), Gemini (Gemini 3 / Pro, accessed Nov 2026), GitHub Copilot (VS Code extension, accessed Nov 2026)
-* Parts of the project where they were used: Boilerplate code drafts (regex date parsing, ICS calendar export, UI layout), debugging dependency/parsing errors, writing unit test templates, and refining the wording of the final report.
-* Parts written without AI assistance: Project architecture design, manual annotation of the ground-truth syllabus/outline dataset, core prompt engineering and extraction pipeline logic, evaluation metric calculations, and final integration testing.
+* **Were generative AI tools used?** Yes.
+* **Tools and versions:**
+  * Claude (Anthropic, claude.ai, November-December 2026), used by Fatimah Aldarwish.
+  * [TO COMPLETE by each member: any other tool, with version and dates.]
+* **Where AI was used:** choosing the project idea and planning the work; generating code for the
+  AI extraction part; fixing the README and a failing test; drafting the presentation slides.
+  [TO COMPLETE: other members' AI use.]
+* **What AI did not do:** the trained models, the evaluation numbers and the screenshots come from
+  running the project's own code (`scripts/train_model.py`, `scripts/evaluate.py`). No AI tool is
+  used inside the application: Deadline Radar runs locally with scikit-learn models and needs no
+  API key.
 
 ## 2. Prompt log
 
-| # | Date | Member | Tool | Prompt (exact text or short summary) | Purpose |
+| # | Date | Member | Tool | Prompt (short summary) | Purpose |
 |---|---|---|---|---|---|
-| 1 | 2026-11-12 | Member A | ChatGPT | "Write a Python script to compute precision, recall, and F1-score for extracted deadline JSON objects against ground-truth labels." | Draft boilerplate evaluation script structure. |
-| 2 | 2026-11-15 | Member B | GitHub Copilot | Inline autocomplete for `pdfplumber` and `python-docx` text cleaning functions (stripping headers, footers, and extra whitespace). | Speed up preprocessing utility functions. |
-| 3 | 2026-11-18 | Member C | Gemini | "How do I enforce strict JSON schema output with fields for task_title, due_date, and weight when extracting deadlines from noisy syllabus text?" | Troubleshoot malformed JSON responses from the extraction model. |
-| 4 | 2026-11-21 | Member D | ChatGPT | "Generate a Python snippet using the `icalendar` library to export a list of deadline dictionaries into a downloadable `.ics` file." | Build calendar export functionality. |
-| 5 | 2026-11-25 | Member E | Gemini | "Fix Streamlit session state resetting whenever a user filters deadlines by course name." | Debug UI state persistence issue. |
-| 6 | 2026-11-28 | Member E | ChatGPT | "Improve the clarity and conciseness of our System Architecture and Limitations sections in the final report." | Polish report phrasing and grammar. |
+| 1 | 2026-11-02 to 11-11 | Fatimah | Claude | Asked for project ideas and a plan for the chosen idea | Choose the topic ("Deadline Radar") and plan the work split |
+| 2 | 2026-11-13 to 11-29 | Fatimah | Claude | Asked Claude to write the text preprocessing (placeholder tokens) and the two TF-IDF + Logistic Regression classifiers with saving and loading (`src/ai_model.py`) | Generate code for the AI models |
+| 3 | 2026-11-13 to 11-29 | Fatimah | Claude | Asked Claude to write the keyword-rule baseline for comparison | Generate code for the baseline |
+| 4 | 2026-11-13 to 11-29 | Fatimah | Claude | Asked Claude to write the extraction of assessment names, dates, weeks and weights from the detected lines (`src/ai_extractor.py`) | Generate code for the extraction |
+| 5 | 2026-11-13 to 11-29 | Fatimah | Claude | Asked Claude to write the training script (`scripts/train_model.py`) | Generate code for training |
+| 6 | 2026-12-05 | Fatimah | Claude | Pasted a failing pytest result; asked for README fixes | Fix a Windows line-ending problem (`.gitattributes`) and the README |
+| 7 | 2026-12-05 | Fatimah | Claude | Asked for a draft presentation | Draft slides and speaker notes |
+| 8 | [date] | Jana | [tool] | [TO COMPLETE] | [purpose] |
+| 9 | [date] | Raseel | [tool] | [TO COMPLETE] | [purpose] |
+| 10 | [date] | Linah | [tool] | [TO COMPLETE] | [purpose] |
+| 11 | [date] | Aseel | [tool] | [TO COMPLETE] | [purpose] |
 
-## 3. Generated suggestions and decisions
+## 3. Suggestions received and decisions
 
-| # | Suggestion received (short) | Accepted / modified / rejected | Reason |
+| # | Suggestion (short) | Accepted / modified / rejected | Reason |
 |---|---|---|---|
-| 1 | Use `fuzzywuzzy` string matching to compare extracted task titles against ground truth. | Modified | Accepted the idea of fuzzy matching, but switched to `rapidfuzz` for faster execution and added an exact date-match requirement first. |
-| 2 | Regex pattern for extracting `MM/DD` and `Month DD` dates from raw text. | Modified | Worked for standard formats, but failed on relative dates (e.g., "Week 5 Friday") and missing years; added custom fallback rules. |
-| 3 | Pydantic `BaseModel` schema for validating LLM extraction outputs. | Accepted | Eliminated JSON parsing crashes and cleanly handled missing optional fields like time or grade weight. |
-| 4 | Use `datetime.now()` as default when a syllabus omits the year. | Rejected | Caused dates in Spring semester syllabi to default to the wrong academic year; replaced with semester-start metadata input. |
-| 5 | Wrapping the Streamlit filter widgets inside `st.form` with `st.session_state` keys. | Accepted | Prevented full-page reruns from clearing uploaded files. |
+| 1 | Project idea "Deadline Radar" and five-part work split | Accepted | Useful to every student; fits the Document Processing category |
+| 2 | `pdfplumber` and `dateparser` for reading PDFs and dates | Modified | PyMuPDF and regular expressions were used instead; `dateparser` matches words such as "may" |
+| 3 | Generated code for the classifiers, baseline, extraction and training | Accepted | Worked as generated; checked with the unit tests and the evaluation |
+| 4 | `.gitattributes` and README fixes | Accepted | The failing test passed on Windows afterwards |
+| 5 | Presentation draft | Accepted, then reviewed by each presenter | Each member checks their own slides |
+| 6 | [TO COMPLETE by each member] | | |
 
 ## 4. Verification of generated content
 
 | # | What was verified | How | Result |
 |---|---|---|---|
-| 1 | Evaluation metrics script (`scripts/evaluate.py`) | Hand-calculated precision/recall on a 5-document mini-batch and compared against script output. | Passed |
-| 2 | PDF/DOCX text extraction pipeline | Inspected raw extracted text line-by-line against 10 sample course outlines (tables, multi-column layouts). | Corrected (adjusted table extraction settings) |
-| 3 | Pydantic schema & fallback date parser | Ran unit tests in `tests/` covering edge cases (missing years, "TBD" deadlines, midnight `23:59` defaults). | Corrected (fixed regex year inference) |
-| 4 | `.ics` calendar file generator | Exported sample deadlines and imported the generated `.ics` file into Google Calendar and Apple Calendar to verify timezones and titles. | Passed |
-| 5 | Final report text | Cross-checked all architectural descriptions and metric numbers against our actual codebase and `evaluate.py` logs. | Passed |
+| 1 | AI extraction code | Unit tests in `tests/test_ai_extractor.py`; trained with `scripts/train_model.py` and evaluated on the 7 unseen test outlines with `scripts/evaluate.py` | Tests pass; detector F1 89.5% vs 75.1% for the keyword baseline |
+| 2 | Numbers on the slides | Compared with `reports/metrics.json` and `reports/evaluation_report.md` | Match |
+| 3 | Whole project | `python -m pytest` on Windows 11, Python 3.14 | 74 passed |
+| 4 | [TO COMPLETE by each member] | | |
 
 ## 5. Corrections made
 
-| # | Problem found in the generated content | Correction |
+| # | Problem found | Correction |
 |---|---|---|
-| 1 | Generated regex did not handle dates without a year or date ranges (e.g., "Nov 10–12"). | Updated the date normalizer to infer the academic year from course metadata and take the end date of a range as the deadline. |
-| 2 | Suggested `icalendar` code created naive `datetime` objects without timezone info, shifting deadlines by several hours upon import. | Added explicit timezone localization (`Asia/Riyadh` / UTC+3) before serializing events to `.ics`. |
-| 3 | AI-generated evaluation matching counted a prediction as correct even if the date was off by one day when the title matched. | Enforced strict ISO date equality (`YYYY-MM-DD`) before applying title similarity thresholds. |
+| 1 | `test_empty_pdf_is_rejected` failed on Windows because Git converted line endings inside a PDF | Added `.gitattributes` |
+| 2 | README clone command contained `< >`; it referred to a file that does not exist | Fixed |
+| 3 | [TO COMPLETE by each member] | |
 
 ## 6. Independent work statement
 
-* Member A (Dataset and Evaluation): Collected and anonymized sample course outlines, manually annotated ground-truth deadlines (titles, dates, weights), designed the train/test split, and verified all final precision, recall, and F1 scores.
-* Member B (Processing Pipeline): Designed the document ingestion pipeline for PDF, DOCX, and plain-text syllabi, implemented table-to-text linearization, and wrote preprocessing filters to remove boilerplate university policies.
-* Member C (AI Extraction): Designed the extraction prompt architecture, configured structured output validation, tuned confidence thresholds, and handled multi-deadline chunking for long syllabi.
-* Member D (Calendar and Visuals): Built the timeline/calendar visualization components, implemented `.ics` calendar export with timezone handling, and designed color-coded urgency indicators for upcoming deadlines.
-* Member E (App and Engineering): Architected the end-to-end application repository, built the user interface, integrated all modules, wrote the automated test suite, and managed version control and deployment.
+* **Jana Ali Al Ramadhan (Dataset and Evaluation):** [what you did yourself, and any AI use.]
+* **Raseel Abdullah Aljabr (Processing Pipeline):** [what you did yourself, and any AI use.]
+* **Fatimah Aldarwish (AI Extraction):** the code for the AI part was generated with Claude. I
+  reviewed it, ran the unit tests (`tests/test_ai_extractor.py` and the full suite, 74 passing on
+  Windows), and checked the evaluation results of the trained model against the keyword baseline
+  (`reports/evaluation_report.md`).
+* **Linah Mousa Nashir (Calendar and Visuals):** [what you did yourself, and any AI use.]
+* **Aseel Ehab Rasim Alashqar (App and Engineering):** [what you did yourself, and any AI use.]
 
 ## 7. Declaration
 
-We confirm that this report is complete and that all AI assistance used in the project is listed above.
+We confirm that this report lists all AI assistance used in the project.
 
-[Member A Jana Ali Al Ramadhan], [Member B Raseel Abdullah Aljabr], [Member C Fatimah Aldarwish], [Member D Linah Mousa Nashir], [Member E Aseel Ehab Rasim Alashqar] — December 1, 2026
-```[cite: 1]
-
+Jana Ali Al Ramadhan · Raseel Abdullah Aljabr · Fatimah Aldarwish · Linah Mousa Nashir ·
+Aseel Ehab Rasim Alashqar — December 5, 2026
