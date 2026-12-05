@@ -43,7 +43,6 @@ ARTI303 Final Project. This report lists the use of generative AI tools in the p
 | 3 | Generated code for the classifiers, baseline, extraction and training | Accepted | Worked as generated; checked with the unit tests and the evaluation |
 | 4 | `.gitattributes` and README fixes | Accepted | The failing test passed on Windows afterwards |
 | 5 | Presentation draft | Accepted, then reviewed by each presenter | Each member checks their own slides |
-| 6 | [TO COMPLETE by each member] | | |
 
 ## 4. Verification of generated content
 
