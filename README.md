@@ -105,7 +105,7 @@ deadline-radar/
 ├── scripts/                    collect data, make samples, train, evaluate, build docs
 ├── tests/                      pytest suite (74 tests)
 ├── reports/                    evaluation report, metrics, error examples, figures
-└── docs/                       report, technical guide (PDF), AI usage template, slides outline
+└── docs/                       report, technical guide (PDF), AI usage report
 ```
 
 ## 5. Installation
@@ -113,7 +113,7 @@ deadline-radar/
 Python 3.11 or newer is required (tested with Python 3.14 on Windows 11).
 
 ```bash
-git clone <https://github.com/aseel-uni-acc/ARTI303-Project.git> ARTI303-Project
+git clone https://github.com/aseel-uni-acc/ARTI303-Project.git
 cd ARTI303-Project
 python -m venv .venv
 # Windows
@@ -250,7 +250,6 @@ python scripts/build_docs.py                   # PDF documents in docs/
 ## 14. Further documents
 
 * `docs/Deadline_Radar_Technical_Guide.pdf` - data sources, how to run, how it was built, libraries, extension guide
-* `docs/project_report.md` / `.pdf` - project report (team details to be completed)
-* `docs/ai_usage_report_template.md` - AI usage report template (required by the guidelines)
-* `docs/presentation_outline.md` - slide-by-slide outline for the final presentation
+* `docs/project_report.md` / `.pdf` - project report
+* `docs/ai_usage_report.md` - AI usage report (required by the guidelines)
 * `reports/evaluation_report.md` - full evaluation
