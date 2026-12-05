@@ -31,7 +31,7 @@ ARTI303 Final Project. This report lists the use of generative AI tools in the p
 | 7 | 2026-12-05 | Fatimah | Claude | Asked for a draft presentation | Draft slides and speaker notes |
 | 8 |  5/12/2026 | Jana | ChatGPT |  Asked for an explanation of the dataset, ground truth annotations, and model evaluation resultS |  Understand the dataset preparation and interpret the model's performance |
 | 9 | [date] | Raseel | [tool] | [TO COMPLETE] | [purpose] |
-| 10 | [date] | Linah | [tool] | [TO COMPLETE] | [purpose] |
+| 10 | 5-12-2026 | Linah | CHATGPT |Asked ChatGPT to generate code for the project and explain the code and its functionality |Generate code and understand its implementation |
 | 11 | 5/12/2026 | Aseel | Claude AI | Asked to check the code for any errors | Debugging and final checking |
 
 ## 3. Suggestions received and decisions
