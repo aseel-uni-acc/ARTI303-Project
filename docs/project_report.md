@@ -14,7 +14,7 @@ Category: Document Processing / AI for Education
 | Member D - Calendar and Visuals | Linah Mousa Nashir | 2230007226 |
 | Member E - App and Engineering | Aseel Ehab Rasim Alashqar | 2250009331 |
 
-Repository: [[GitHub link](https://github.com/aseel-uni-acc/ARTI303-Project)]. 
+Repository: https://github.com/aseel-uni-acc/ARTI303-Project
 
 ## 2. Introduction
 
@@ -254,13 +254,13 @@ universities, a comparison with a pretrained language model, and reminders befor
 
 ## 17. Individual contributions
 
-| Member | Contribution (to be completed by each member) |
+| Member | Part |
 |---|---|
-| Jana Ali Al Ramadhan - Dataset and Evaluation | [Collected the 40 outlines, labelled 23, ran the evaluation, wrote sections 7 and 11] |
-|  Raseel Abdullah Aljabr - Processing Pipeline | [Load, validate and clean stages, sections 9] |
-| Fatimah Aldarwish - AI Extraction | [Classifiers, extraction rules, baseline comparison, section 10] |
-| Linah Mousa Nashir - Calendar and Visuals | [Week-to-date conversion, calendar, heatmaps, charts, exports] |
-| Aseel Ehab Rasim Alashqar - App and Engineering | [Streamlit app, configuration, logging, tests, README, live demo] |
+| Jana Ali Al Ramadhan | Dataset and Evaluation: data collection, labelling, train/test split, evaluation |
+| Raseel Abdullah Aljabr | Processing Pipeline: loading, validation and cleaning of PDF/Word outlines |
+| Fatimah Aldarwish | AI Extraction: classifiers, keyword baseline, extraction of assessment details |
+| Linah Mousa Nashir | Calendar and Visuals: week-to-date conversion, calendar, workload heatmaps, charts, exports |
+| Aseel Ehab Rasim Alashqar | App and Engineering: Streamlit app, configuration, logging, tests, README, integration |
 
 Timeline followed: data collection and labelling (Nov 11-17), core build (Nov 18-24),
 evaluation, tests, report and slides (Nov 25 - Dec 1), final checks and submission (Dec 2-3).

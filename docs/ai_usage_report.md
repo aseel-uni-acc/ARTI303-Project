@@ -1,0 +1,81 @@
+# Deadline Radar - AI Usage Report
+
+ARTI303 Final Project. This report lists the use of generative AI tools in the project.
+Rows marked **[TO COMPLETE]** must be filled in by that member before submission
+(write "no AI tools used" if that is the case).
+
+## 1. Summary
+
+* **Were generative AI tools used?** Yes.
+* **Tools and versions:**
+  * Claude (Anthropic, claude.ai, November-December 2026), used by Fatimah Aldarwish.
+  * [TO COMPLETE by each member: any other tool, with version and dates.]
+* **Where AI was used:** choosing the project idea and planning the work; generating code for the
+  AI extraction part; fixing the README and a failing test; drafting the presentation slides.
+  [TO COMPLETE: other members' AI use.]
+* **What AI did not do:** the trained models, the evaluation numbers and the screenshots come from
+  running the project's own code (`scripts/train_model.py`, `scripts/evaluate.py`). No AI tool is
+  used inside the application: Deadline Radar runs locally with scikit-learn models and needs no
+  API key.
+
+## 2. Prompt log
+
+| # | Date | Member | Tool | Prompt (short summary) | Purpose |
+|---|---|---|---|---|---|
+| 1 | 2026-11-02 to 11-11 | Fatimah | Claude | Asked for project ideas and a plan for the chosen idea | Choose the topic ("Deadline Radar") and plan the work split |
+| 2 | 2026-11-13 to 11-29 | Fatimah | Claude | Asked Claude to write the text preprocessing (placeholder tokens) and the two TF-IDF + Logistic Regression classifiers with saving and loading (`src/ai_model.py`) | Generate code for the AI models |
+| 3 | 2026-11-13 to 11-29 | Fatimah | Claude | Asked Claude to write the keyword-rule baseline for comparison | Generate code for the baseline |
+| 4 | 2026-11-13 to 11-29 | Fatimah | Claude | Asked Claude to write the extraction of assessment names, dates, weeks and weights from the detected lines (`src/ai_extractor.py`) | Generate code for the extraction |
+| 5 | 2026-11-13 to 11-29 | Fatimah | Claude | Asked Claude to write the training script (`scripts/train_model.py`) | Generate code for training |
+| 6 | 2026-12-05 | Fatimah | Claude | Pasted a failing pytest result; asked for README fixes | Fix a Windows line-ending problem (`.gitattributes`) and the README |
+| 7 | 2026-12-05 | Fatimah | Claude | Asked for a draft presentation | Draft slides and speaker notes |
+| 8 | [date] | Jana | [tool] | [TO COMPLETE] | [purpose] |
+| 9 | [date] | Raseel | [tool] | [TO COMPLETE] | [purpose] |
+| 10 | [date] | Linah | [tool] | [TO COMPLETE] | [purpose] |
+| 11 | [date] | Aseel | [tool] | [TO COMPLETE] | [purpose] |
+
+## 3. Suggestions received and decisions
+
+| # | Suggestion (short) | Accepted / modified / rejected | Reason |
+|---|---|---|---|
+| 1 | Project idea "Deadline Radar" and five-part work split | Accepted | Useful to every student; fits the Document Processing category |
+| 2 | `pdfplumber` and `dateparser` for reading PDFs and dates | Modified | PyMuPDF and regular expressions were used instead; `dateparser` matches words such as "may" |
+| 3 | Generated code for the classifiers, baseline, extraction and training | Accepted | Worked as generated; checked with the unit tests and the evaluation |
+| 4 | `.gitattributes` and README fixes | Accepted | The failing test passed on Windows afterwards |
+| 5 | Presentation draft | Accepted, then reviewed by each presenter | Each member checks their own slides |
+| 6 | [TO COMPLETE by each member] | | |
+
+## 4. Verification of generated content
+
+| # | What was verified | How | Result |
+|---|---|---|---|
+| 1 | AI extraction code | Unit tests in `tests/test_ai_extractor.py`; trained with `scripts/train_model.py` and evaluated on the 7 unseen test outlines with `scripts/evaluate.py` | Tests pass; detector F1 89.5% vs 75.1% for the keyword baseline |
+| 2 | Numbers on the slides | Compared with `reports/metrics.json` and `reports/evaluation_report.md` | Match |
+| 3 | Whole project | `python -m pytest` on Windows 11, Python 3.14 | 74 passed |
+| 4 | [TO COMPLETE by each member] | | |
+
+## 5. Corrections made
+
+| # | Problem found | Correction |
+|---|---|---|
+| 1 | `test_empty_pdf_is_rejected` failed on Windows because Git converted line endings inside a PDF | Added `.gitattributes` |
+| 2 | README clone command contained `< >`; it referred to a file that does not exist | Fixed |
+| 3 | [TO COMPLETE by each member] | |
+
+## 6. Independent work statement
+
+* **Jana Ali Al Ramadhan (Dataset and Evaluation):** [what you did yourself, and any AI use.]
+* **Raseel Abdullah Aljabr (Processing Pipeline):** [what you did yourself, and any AI use.]
+* **Fatimah Aldarwish (AI Extraction):** the code for the AI part was generated with Claude. I
+  reviewed it, ran the unit tests (`tests/test_ai_extractor.py` and the full suite, 74 passing on
+  Windows), and checked the evaluation results of the trained model against the keyword baseline
+  (`reports/evaluation_report.md`).
+* **Linah Mousa Nashir (Calendar and Visuals):** [what you did yourself, and any AI use.]
+* **Aseel Ehab Rasim Alashqar (App and Engineering):** [what you did yourself, and any AI use.]
+
+## 7. Declaration
+
+We confirm that this report lists all AI assistance used in the project.
+
+Jana Ali Al Ramadhan · Raseel Abdullah Aljabr · Fatimah Aldarwish · Linah Mousa Nashir ·
+Aseel Ehab Rasim Alashqar — December 5, 2026
