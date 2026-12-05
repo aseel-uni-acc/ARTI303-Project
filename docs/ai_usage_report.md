@@ -29,7 +29,7 @@ ARTI303 Final Project. This report lists the use of generative AI tools in the p
 | 5 | 2026-11-13 to 11-29 | Fatimah | Claude | Asked Claude to write the training script (`scripts/train_model.py`) | Generate code for training |
 | 6 | 2026-12-05 | Fatimah | Claude | Pasted a failing pytest result; asked for README fixes | Fix a Windows line-ending problem (`.gitattributes`) and the README |
 | 7 | 2026-12-05 | Fatimah | Claude | Asked for a draft presentation | Draft slides and speaker notes |
-| 8 | [date] | Jana | [tool] | [TO COMPLETE] | [purpose] |
+| 8 |  5/12/2026 | Jana | ChatGPT |  Asked for an explanation of the dataset, ground truth annotations, and model evaluation resultS |  Understand the dataset preparation and interpret the model's performance |
 | 9 | [date] | Raseel | [tool] | [TO COMPLETE] | [purpose] |
 | 10 | [date] | Linah | [tool] | [TO COMPLETE] | [purpose] |
 | 11 | 5/12/2026 | Aseel | Claude AI | Asked to check the code for any errors | Debugging and final checking |
