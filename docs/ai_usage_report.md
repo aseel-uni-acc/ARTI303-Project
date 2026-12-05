@@ -1,7 +1,6 @@
 # Deadline Radar - AI Usage Report
 
 ARTI303 Final Project. This report lists the use of generative AI tools in the project.
-Rows marked **[TO COMPLETE]** must be filled in by that member before submission
 (write "no AI tools used" if that is the case).
 
 ## 1. Summary
@@ -9,10 +8,11 @@ Rows marked **[TO COMPLETE]** must be filled in by that member before submission
 * **Were generative AI tools used?** Yes.
 * **Tools and versions:**
   * Claude (Anthropic, claude.ai, November-December 2026), used by Fatimah Aldarwish.
+  * Gemini (Hydrogen Agent, Google Pro Plan , November-December 2026), used by Aseel Alashqar.
   * [TO COMPLETE by each member: any other tool, with version and dates.]
 * **Where AI was used:** choosing the project idea and planning the work; generating code for the
   AI extraction part; fixing the README and a failing test; drafting the presentation slides.
-  [TO COMPLETE: other members' AI use.]
+ 
 * **What AI did not do:** the trained models, the evaluation numbers and the screenshots come from
   running the project's own code (`scripts/train_model.py`, `scripts/evaluate.py`). No AI tool is
   used inside the application: Deadline Radar runs locally with scikit-learn models and needs no
@@ -32,7 +32,7 @@ Rows marked **[TO COMPLETE]** must be filled in by that member before submission
 | 8 | [date] | Jana | [tool] | [TO COMPLETE] | [purpose] |
 | 9 | [date] | Raseel | [tool] | [TO COMPLETE] | [purpose] |
 | 10 | [date] | Linah | [tool] | [TO COMPLETE] | [purpose] |
-| 11 | [date] | Aseel | [tool] | [TO COMPLETE] | [purpose] |
+| 11 | 5/12/2026 | Aseel | Claude AI | Asked to check the code for any errors | Debugging and final checking |
 
 ## 3. Suggestions received and decisions
 
@@ -52,7 +52,7 @@ Rows marked **[TO COMPLETE]** must be filled in by that member before submission
 | 1 | AI extraction code | Unit tests in `tests/test_ai_extractor.py`; trained with `scripts/train_model.py` and evaluated on the 7 unseen test outlines with `scripts/evaluate.py` | Tests pass; detector F1 89.5% vs 75.1% for the keyword baseline |
 | 2 | Numbers on the slides | Compared with `reports/metrics.json` and `reports/evaluation_report.md` | Match |
 | 3 | Whole project | `python -m pytest` on Windows 11, Python 3.14 | 74 passed |
-| 4 | [TO COMPLETE by each member] | | |
+
 
 ## 5. Corrections made
 
@@ -60,7 +60,6 @@ Rows marked **[TO COMPLETE]** must be filled in by that member before submission
 |---|---|---|
 | 1 | `test_empty_pdf_is_rejected` failed on Windows because Git converted line endings inside a PDF | Added `.gitattributes` |
 | 2 | README clone command contained `< >`; it referred to a file that does not exist | Fixed |
-| 3 | [TO COMPLETE by each member] | |
 
 ## 6. Independent work statement
 
@@ -71,7 +70,7 @@ Rows marked **[TO COMPLETE]** must be filled in by that member before submission
   Windows), and checked the evaluation results of the trained model against the keyword baseline
   (`reports/evaluation_report.md`).
 * **Linah Mousa Nashir (Calendar and Visuals):** [what you did yourself, and any AI use.]
-* **Aseel Ehab Rasim Alashqar (App and Engineering):** [what you did yourself, and any AI use.]
+* **Aseel Ehab Rasim Alashqar (App and Engineering):** [the code for combining the libraries, linking the data, dividing the work, creating the reports and evaluation the work was a combination of my own and the help of claudeAI]
 
 ## 7. Declaration
 
