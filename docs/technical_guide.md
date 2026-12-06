@@ -69,7 +69,7 @@ allows non-commercial sharing and adaptation with attribution under the same lic
 ### 3.1 Install
 
 ```bash
-cd deadline-radar
+cd ARTI303-Project
 python -m venv .venv
 .venv\Scripts\activate            # macOS / Linux: source .venv/bin/activate
 pip install -r requirements.txt
